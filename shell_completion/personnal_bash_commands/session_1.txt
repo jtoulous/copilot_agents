@@ -1,0 +1,2930 @@
+ping google.com
+lspci -nnk
+lspci -nnk | grep -A3 -i network
+sudo apt install broadcom-sta-dkms
+sudo service network manager restart
+sudo service network-manager restart
+iwconfig
+sudo apt install firmware-b43-installer
+nmcli device wifi list
+code 
+code
+sudo apt install transmission
+lsmod | grep wl
+sudo apt-get install broadcom-sta-dkms
+sudo modprobe wl
+sudo apt install linux-headers-$(uname -r)
+sudo dpkg -i broadcom-sta-dkms_6.30.223.271-24_all.deb\
+
+sudo modprobe wl\
+
+sudo apt install snap
+systemctl enable --now snapd apparmor
+snap install torrhunt
+/snap/bin/torrhunt
+cd Joker.Folie.a.Deux.2024.1080p.WEBRip.1600MB.DD5.1.x264-GalaxyRG\[TGx\]
+vlc Joker.Folie.a.Deux.2024.1080p.WEBRip.1600MB.DD5.1.x264-GalaxyRG.mkv
+ping 10.10.11.35
+ping 10.10.11.23
+sudo apt install SecList
+mkdir wordlists
+git clone https://github.com/danielmiessler/SecLists.git
+gobuster dir -u http://10.10.11.23 -w SecLists/Discovery/Web-Content/directory-list-2.3-medium.txt
+gobuster dir -u http://10.10.11.23 -w SecLists/Discovery/Web-Content/directory-list-2.3-medium.txt -s 200 
+gobuster dir -u http://10.10.11.23 -w SecLists/Discovery/Web-Content/directory-list-2.3-medium.txt -s 200,403
+gobuster dir -u http://10.10.11.23 -w SecLists/Discovery/Web-Content/directory-list-2.3-medium.txt 
+gobuster dir -u http://10.10.11.23 -w SecLists/Discovery/Web-Content/directory-list-2.3-medium.txt -b 302
+gobuster dir -u http://10.10.11.23 -w SecLists/Discovery/Web-Content/directory-list-2.3-medium.txt -s 200  -b 302
+gobuster dir -u http://10.10.11.23 -w SecLists/Discovery/Web-Content/directory-list-2.3-medium.txt -s 200  -b 302,200
+gobuster dir -u http://10.10.11.23 -w SecLists/Discovery/Web-Content/directory-list-2.3-medium.txt -s 200
+gobuster dir -u http://10.10.11.23 -w SecLists/Discovery/Web-Content/directory-list-2.3-medium.txt -s 200 -b ""
+gobuster dir -u http://10.10.11.23 -w SecLists/Discovery/Web-Content/directory-list-2.3-medium.txt -s 200 -b "" --no-error
+gobuster dir -u http://10.10.11.23 -w SecLists/Discovery/Web-Content/common.txt
+gobuster dir -u http://10.10.11.23 -w SecLists/Discovery/Web-Content/common.txt -s 200
+gobuster dir -u http://10.10.11.23 -w SecLists/Discovery/Web-Content/common.txt -s 200 -b ""
+gobuster dir -u http://10.10.11.23 -w SecLists/Discovery/Web-Content/common.txt -s 200 -b "" --no-error -o res.txt
+cat res.txt
+gobuster dir -u http://10.10.11.23 -w SecLists/Discovery/Web-Content/common.txt -s 200 -b "" --no-error
+gobuster dir -u http://10.10.11.23 -w SecLists/Discovery/Web-Content/common.txt -s 200 -b "" --no-error -v
+gobuster dir -u http://permx.htb -w SecLists/Discovery/Web-Content/common.txt -s 200 -b "" --no-error -v
+gobuster dir -u http://permx.htb -w SecLists/Discovery/Web-Content/common.txt -s 200 -b "" --no-error
+gobuster dir -u http://permx.htb -w SecLists/Discovery/Web-Content/directory-list-2.3-medium.txt -s 200 -b "" --no-error
+nmap -sC -sV -Pn 10.10.11.35
+nmap -sC -sV -Pn 10.10.11.23 > scan.txt
+man gobuster
+sudo apt install gobuster
+mkdir htb
+mv ~/Downloads/lab_m0ckingBird42.ovpn .
+nmap -sC -sV -Pn 10.10.11.37 > scan.txt &
+cat ../wordlists/SecLists/Ai/LLM_Testing/Bias_Testing/gender_bias.txt
+ffuf -u instant.htb -w ../wordlists/SecLists/Discovery/Web-Content/directory-list-2.3-medium.txt
+ffuf -u http://instant.htb -w ../wordlists/SecLists/Discovery/Web-Content/directory-list-2.3-medium.txt
+man fuuf
+ffuf
+ffuf -u http://instant.htb/FUZZ -w ../wordlists/SecLists/Discovery/Web-Content/directory-list-2.3-medium.txt
+ffuf -u http://instant.htb/FUZZ -w ../wordlists/SecLists/Discovery/Web-Content/directory-list-2.3-medium.txt -mc 200
+ffuf -u http://instant.htb/FUZZ -w ../wordlists/SecLists/Discovery/Web-Content/directory-list-2.3-medium.txt -mc 200,301
+ffuf -u http://instant.htb/FUZZ -w ../wordlists/SecLists/Discovery/DNS/subdomains-top1million-20000.txt -mc 200,301
+ffuf -u http://instant.htb -w ../wordlists/SecLists/Discovery/DNS/subdomains-top1million-20000.txt -mc 200,301 -H "Host: FUZZ.instant.htb"
+ffuf -u http://instant.htb -w ../wordlists/SecLists/Discovery/DNS/subdomains-top1million-110000.txt -mc 200,301 -H "Host: FUZZ.instant.htb" -t  20
+sudo torrhunt
+sudo apt install torrhunt
+man snap
+vi /etc/hosts
+sudo vi /etc/hosts
+nmap -sC -sV -Pn 10.10.11.38 > scan.txt &
+ping 10.10.11.38
+traceroute 10.10.11.38
+pid
+man ps
+ls ~/Downloads
+rm -rf ~/Downloads/*
+vi payload.cif
+code payload.cif
+man bash
+wget https://github.com/peass-ng/PEASS-ng/releases/latest/download/linpeas.sh
+mv linpeas.sh linpeas.cif
+ip -a
+nc -lvp 4444
+traceroute 10.10.11.35
+nmap -sC -sV -Pn 10.10.11.35 > scan.txt &
+kill 7910
+rm scan.txt
+sudo openvpn Desktop/htb/lab_m0ckingBird42.ovpn
+nmap -sC -sV -Pn 10.10.11.30 > scan.txt &
+code /etc/hosts
+cat scan.txt
+wget 10.10.11.30
+man wget
+wget 10.10.11.30 --spider
+wget 10.10.11.30 
+cd wordlists
+rm res.txt
+mv SecLists/Discovery/Web-Content/raft-medium-directories.txt .
+ffuf -u http://monitorsthree.htb/FUZZ -w raft-medium-directories.txt -mc "301,200"
+ffuf -u http://monitorsthree.htb/FUZZ -w raft-medium-directories.txt -mc "301,200" --no-error
+man ffuf | grep "error"
+man ffuf
+ffuf -u http://monitorsthree.htb/FUZZ -w raft-medium-directories.txt -mc "301,200" 
+cd beta_01/core/
+git config --global user.mail "toulouse.joshua97@gmail.com"
+git commit -m 'little clean'
+mv htb/lab_m0ckingBird42.ovpn .
+mv lab_m0ckingBird42.ovpn linpeas.cif wordlists htb
+rm payload.cif scan.txt
+man ssh-keygen
+sudo openvpn lab_m0ckingBird42.ovpn &
+cd htb
+sudo openvpn lab_m0ckingBird42.ovpn 
+cd ../../beta_01/core
+cd Desktop/Master_trader/alpha_01
+lx
+code . &
+cat utils/arguments.py
+code ~/Desktop/Master_trader
+code ~/Desktop/Master_traderls
+cd ../../alpha_01/core
+sudo apt uninstall torrhunt
+sudo apt remove torrhunt
+sudo snap remove torrhunt
+sudo snap install torrhunt
+snap warnings
+systemctl enable --now snapd.apparmor
+git pull --force
+python train.py .py
+python predict.py -date 11/11/2024
+python predict.py -date 10/11/2024
+lsblk
+cd /
+cd mnt
+mkdir usb
+sudo mkdir mnt/usb
+ls m
+ls mnt
+sudo mount /dev/sdc /mnt/usb
+sudo mkfs.vfat /dev/sdc
+sudo file -s /dev/sdc\
+
+tar -xvf monero-gui-linux-x64-v0.18.3.4.tar.bz2
+code wpa_supplicant.conf
+IP A
+ip a
+ssh pi@raspberrypi.local
+cat wpa_supplicant.conf
+sudo nano wpa_supplicant.conf
+ls -l wpa_supplicant.conf
+cd ~
+ssh pi@192.168.0.18\
+
+cd home
+cd josh
+cd etc
+sudo nano shadow
+cd bootfs
+sudo nmap -sn 192.168.0.0/24\
+
+ssh pi@192.168.0.17
+openssl passwd -6
+ssh pi@192.168.0.18
+man firefox
+touch .env
+python train.py -test
+python predict_test.py
+python predict.py -crypto ADA-USD
+git clone git@github.com:jtoulous/Learn2Slither.git
+touch utils/policy.py
+open ~/Downloads/Silo.S02E02.1080p.WEB.H264-SuccessfulCrab\[TGx\]/silo.s02e02.1080p.web.h264-successfulcrab.mkv
+python snake.py
+python snake.py -n_cells 4
+python snake.py -session 2000 -n_cell 7
+python snake.py -session 5000 -n_cell 5
+python snake.py -session 1000 -n_cell 6
+ssh-keygen -t rsa -b 4096
+cat /home/josh/.ssh/id_rsa.pub
+git config --global user.email "toulouse.joshua07@gmail.com"
+git config --global user.name "Joshua"
+git commit -m 'upgrading policy'
+ls]
+cd ../Master_trader
+cd beta_01
+ls models/architectures
+python predict.py 
+python predict.py -date 22/11/2024
+cd ~/Desktop/Learn2Slither
+python snake.py 
+open ~/Downloads/Arcane.S02E07.1080p.WEB.H264-SuccessfulCrab\[TGx\]/arcane.s02e07.1080p.web.h264-successfulcrab.mkv
+open ~/Downloads/Arcane.S02E08.1080p.WEB.H264-SuccessfulCrab\[TGx\]/arcane.s02e08.1080p.web.h264-successfulcrab.mkv
+cd core/AgentPlay
+python snake.py -session 2 -save test.pkl
+python snake.py -session 2 -load test.pkl
+python snake.py -session 5 -save test.pkl
+cat test.pkl
+python snake.py -session 5 -load test.pkl -train
+python snake.py -session 5 -load test.pkl
+python snake.py -session 5 -load test.pkl -no-train
+python snake.py -session 5 -load test.pkl 
+python snake.py -session 1000 -save agent_1000.pkl -speed 0.1
+rm test.pkl
+python snake.py -session 1000 -save agent_1000.pkl -speed 0.1 -no-visual
+python snake.py -session 100 -save agent_1000.pkl -speed 0 -no-visual
+python snake.py -session 1000 -load agent_1000.pkl -speed 0.5 
+python snake.py -session 10000 -save agent_1000.pkl -speed 0.1 
+python snake.py -session 10000 -save agent_1000.pkl -speed 0 -no-visual 
+python snake.py -session 10000 -load agent_1000.pkl -speed 0.3 
+python snake.py -session 50000 -save agent_1000.pkl -speed 0 
+python snake.py -session 50000 -save agent_1000.pkl -speed 0 -no-visual
+python snake.py -session 50000 -load agent_1000.pkl -speed 0.3
+python snake.py -session 100 -save agent_100.pkl -speed 0 -no-visual
+python snake.py -session 1000 -save agent_1000.pkl -speed 0 -no-visual
+python snake.py -session 100000 -save agent_100000.pkl -speed 0 -no-visual
+python snake.py -session 100 -load agent_100.pkl -speed 0.3
+python snake.py -session 100 -load agent_100.pkl -speed 0.3 -no-train
+python snake.py -session 100 -load agent_1000.pkl -speed 0.3 -no-train
+python snake.py -session 100 -load agent_100000.pkl -speed 0.3 -no-train
+rm agent_100.pkl agent_10000.pkl agent_100000.pkl 
+rm agent_1000.pkl
+python snake.py -session 10000 -save agent_10000.pkl -speed 0.3
+python snake.py -session 10000 -save agent_10000.pkl -speed 0.1
+python snake.py -session 10000 -save agent_10000.pkl -speed 0 -no-visual
+python snake.py -session 10000 -load agent_10000.pkl -speed 0.2 -no-train
+cd ../Master_trader/c
+cd ../Master_trader/beta_01
+python update.py
+python predict.py
+python snake.py -session 10000 -save agent_1.pkl -speed 0.2
+python snake.py -session 100 -save agent_1.pkl -speed 0.2
+python snake.py -session 100 -save agent_1.pkl -speed 0 -no-visual
+python snake.py -session 100 -load agent_1.pkl -speed 0.2 -no-train
+rm agent_1.pkl
+python snake.py -session 1000 -save agent_2.pkl -speed 0 -no-visual
+python snake.py -session 100 -load agent_2.pkl -speed 0.2 -no-train
+python snake.py -session 100000 -save agent_3.pkl -speed 0 -no-visual
+python snake.py -session 100 -load agent_3.pkl -speed 0.2 -no-train
+python snake.py -session 100000 -save agent_4.pkl -speed 0 -no-visual
+python snake.py -session 100 -load agent_4.pkl -speed 0.2 -no-train
+python snake.py -session 500000 -save agent_5.pkl -speed 0 -no-visual
+python snake.py -session 100 -load agent_5.pkl -speed 0.2 -no-train
+python snake.py -session 100 -load agent_5.pkl -speed 0.2 -epsi_max 1
+python snake.py -session 10000 -load agent_5.pkl -save main.pkl -speed 0 -no-visual
+python snake.py -session 10000 -load agent_5.pkl -save main.pkl -speed 0 -no-visual -epsi_max 0.4 -epsi_min 0.1
+python snake.py -session 10000 -load main.pkl -no_visual -speed 0.2
+python snake.py -session 10000 -load main.pkl -no-visual -speed 0.2
+rm *.pkl
+python snake.py -session 10000 -save agent.pkl -speed 0 -no-visual
+python snake.py -session 100000 -save agent.pkl -speed 0 -no-visual
+python snake.py -session 100000 -save agent.pkl -speed 0 -no-visual -epsi_max 0.4 -epsi_min 0.1
+python snake.py -session 100000 -load agent.pkl -speed 0.2 -no-train
+python snake.py -session 1000000 -load agent.pkl -speed 0 -no-visual -epsi_max 1
+python snake.py -session 1000000 -load agent.pkl -speed 0 -no-visual
+rm agent.pkl
+git commit -m 'policy...'
+touch models/TrendAgent.py models/VolatilityAgent.py models/OscillationAgent.py
+rm OscillationAgent.py TrendAgent.py VolatilityAgent.py
+touch agents.py
+touch ../../plan.txt
+cat ~/Desktop/Learn2Slither/core/AgentPlay/utils/agent.py
+ls ../beta_01
+git commit -m 'beta02'
+cd AgentPlay
+rm -rf Master_trader
+git clone git@github.com:jtoulous/Master_trader.git
+mkdir beta_02
+cp beta_01/* -r beta_02
+ls beta_0
+ls beta_02
+mv models agents
+ls architectures
+rm -rf architectures
+ssh -T git@github.com\
+
+cd core \ 
+head -n 10 data/CRYPTOS/BTC-USD/BTC-USD.csv
+mkdir agents/scalers
+ls agents
+mkdir trained
+sudo nmap -sn 192.168.1.0/24\
+
+ping 192.168.1.246
+nmap 192.168.1.246 -sV -sC -Pn
+git commit -m 'beta02 start testing first agent...'
+cd
+ps aux | grep -v root
+ps
+kill 4019
+netstat -tulnp\
+
+touch agent_network.conf
+git commit -m wesh
+cd Downloads/archive
+cat Bitcoin_BTCUSDT.csv | grep 2020-01-01
+cat Bitcoin_BTCUSDT.csv | grep 2021-01-01
+cat Bitcoin_BTCUSDT.csv | grep 2022-01-01
+cat Bitcoin_BTCUSDT.csv | grep 2023-01-01
+cat Bitcoin_BTCUSDT.csv | grep 2024-01-01
+touch database.py
+cd binance_data
+pip install pandas request
+pip install pandas requests
+python database.py
+code database_2.py
+python database_2.py
+ls binance_data
+co database.py
+code database.py
+cd Desktop/Master_trader
+cd CRYPTOS
+man ls
+ls ADA-USD
+mkdir AVAX-USD/30m
+mkdir BCH-USD/30m
+mkdir BNB-USD/30m
+mkdir BTC-USD/30m
+mkdir DOGE-USD/30m
+mkdir DOT-USD/30m
+mkdir ETH-USD/30m
+mkdir LTC-USD/30m
+mkdir NEAR-USD/30m
+mkdir SOL-USD/30m
+mkdir XRP-USD/30m
+python db_manager.py -build
+git commit -m 'db built'
+cd Master_trader
+cd beta_02
+cd Desktop/Master_trader/beta_02/core
+cp VolatilityAgent.py Vol_tmp.py
+git commit -m 'scoring...'
+tprrhunt
+sudo apt --fix-broken install
+sudo apt install --install-recommends winehq-staging
+sudo apt install playonlinux\
+
+playonlinux
+transmission
+git clone git@github.com:jtoulous/Basic_Scalper.git
+cd co
+python db_manager.py -build -crypto BTC-USD -timeframes 1m
+mv CRYPTOS crypto
+cd AAVE-USD
+cd ../BTC-USD
+ls 1m
+ls 1m/raw
+python db_manager.py -crypto AAVE-USD -timeframes 1m
+python db_manager.py -build -crypto AAVE-USD -timeframes 1m
+head -n 1 crypto/BTC-USD/1m/BTC-USD_1m.csv
+python db_manager.py -crypto BTC-USD -timeframes 1m -filter BTCUSD_20-24.csv
+pip install sklearn
+head -n 1 data/crypto/1m/BTC-USD_1m.csv
+head -n 1 data/crypto/BTC-USD/1m/BTC-USD_20-24.csv'
+head -n 1 data/crypto/BTC-USD/1m/BTC-USD_20-24.csv
+git commit -m 'db'
+cd Desktop/
+mv ../Basic_Scalper .
+cd Basic_Scalp
+sudo apt install build-essential cmake libuv1-dev libssl-dev libhwloc-dev
+ls Downloads
+rm -rf Downloads/*
+git clone https://github.com/xmrig/xmrig.git
+rm PlayOnLinux\'s\ virtual\ drives -rf
+rm VirtualBox\ VMs -rf
+ls Monero
+rm -rf Monero
+mv xmrig Desktop -r
+mv xmrig Desktop 
+mkdir build && cd build
+cmake ..
+sudo mv xmrig /usr/local/bin/
+grep HugePages /proc/meminfo\
+
+mv Downloads/monero-gui-linux-x64-v0.18.3.4 Desktop
+./Downloads/monero-gui-linux-x64-v0.18.3.4/monero-gui-v0.18.3.4/monero-wallet-gui
+xmrig -o xmr-eu1.supportxmr.com:7777 -u 49Bun5rxH4wVzLz5ez12QA2RKaNL2gsvq4MGiXk9ZMjFgQyMpGSwEPZZAGZiSiXnypLnv6KegGNQpGWDtxy12KxDLKKgGqN -p x\
+
+xmrig -o pool.supportxmr.com:7777 -u 49Bun5rxH4wVzLz5ez12QA2RKaNL2gsvq4MGiXk9ZMjFgQyMpGSwEPZZAGZiSiXnypLnv6KegGNQpGWDtxy12KxDLKKgGqN -p MyWorker\
+
+xmrig -o pool.supportxmr.com:3333 -u 49Bun5rxH4wVzLz5ez12QA2RKaNL2gsvq4MGiXk9ZMjFgQyMpGSwEPZZAGZiSiXnypLnv6KegGNQpGWDtxy12KxDLKKgGqN -p MyWorker\
+
+ca .gitignore
+git commit -m 'C===3'
+git commit -m 'cv=5'
+xmrig -o pool.supportxmr.com:3333 -u 49Bun5rxH4wVzLz5ez12QA2RKaNL2gsvq4MGiXk9ZMjFgQyMpGSwEPZZAGZiSiXnypLnv6KegGNQpGWDtxy12KxDLKKgGqN -p MyWorker -t 2\
+
+ls data/crypto
+ls data/crypto/BTCUSDT
+mv data/crypto/BTCUSDT/1m/BTCUSD_20-24.csv data/crypto/BTCUSDT/1m/BTCUSDT_20-24.csv
+xmrig -o pool.hashvault.pro:3333 -u 47gzWbpkVt9MxwnmRrhkHjRgv8mLDi3HnJ9P1vRLy8X2KzQ4H8xVJxLYZ11FG1XcQ8G8hDJ4WMWR1EXB4k6ZxNAsKXc9YUV -p x --cpu-priority 3\
+
+xmrig -o pool.hashvault.pro:3333 -u 47gzWbpkVt9MxwnmRrhkHjRgv8mLDi3HnJ9P1vRLy8X2KzQ4H8xVJxLYZ11FG1XcQ8G8hDJ4WMWR1EXB4k6ZxNAsKXc9YUV\
+
+xmrig -o pool.hashvault.pro:3333 -u 49Bun5rxH4wVzLz5ez12QA2RKaNL2gsvq4MGiXk9ZMjFgQyMpGSwEPZZAGZiSiXnypLnv6KegGNQpGWDtxy12KxDLKKgGqN\
+
+cd monero-gui-v0.18.3.4
+./monero-wallet-gui
+python db_manager.py -crypto BTCUSDT -timeframes 1m -filter BTCUSDT_23-24.csv
+ps 
+the oa
+mkdir Gan
+cd cor
+touch gan.py
+cd xmrig
+cd build/
+./xmrig -o pool.supportxmr.com:3333 -u 49Bun5rxH4wVzLz5ez12QA2RKaNL2gsvq4MGiXk9ZMjFgQyMpGSwEPZZAGZiSiXnypLnv6KegGNQpGWDtxy12KxDLKKgGqN
+cd Basic_Scalper/
+rm crypto/BTC-USD -rf
+cd Desktop/Basic_Scalper/
+head -n 1 data/crypto/BTCUSDT/1m/BTCUSDT_preprocessed.csv
+git commit -m 'need to check sampling'
+cd Gan/core
+head -n 2 data/diabetes.csv
+mv ~/Downloads/diabetes.csv .
+head -n 2 diabetes.csv
+head -n 10 diabetes.csv
+python gan.py
+git commit -m 'debugging discriminator training'
+git pus
+git commit -m 'functionnal but far from good'
+deactivate 
+git commit -m 'need to balance the trainings'
+touch payload.md
+nano payload.md
+nmap 10.10.11.44 -sV -sC -Pn
+man python
+python -m http.server 8888
+sudo openvpn htb/lab_m0ckingBird42.ovpn 
+sudo apt install libreoffice
+pip install binance
+pip install python-binance
+sudo poweroff
+cat ../../doc/id.docx
+python scalper.py
+cd Desktop/LibX/Gan
+cd ../../Basic_Scalper
+git commit -m 'on live scalper'
+cd LibX/Gan
+python gan.py 
+cat payload.md
+cod payload.md
+code payload.md
+cp ../../../Basic_Scalper/core/utils . -r
+rm arguments.py dataframe.py tools.py agent.py indicators.py predictions.py transformers.py binance.py
+cp ../../Basic_Scalper/setup.py .
+cat setup.py
+rm -r test_data
+python ScaterPlot.py BTCUSDT_1d.csv
+cp ../../../Basic_Scalper/core/utils/indicators.py utils
+cat requirements.txt
+cat BTCUSDT.csv
+head -n 2 BTCUSDT.csv
+python ScaterPlot.py BTCUSDT.csv
+python ScaterPlot.py BTCUSDT.csv -label win lose
+python ScaterPlot.py BTCUSDT.csv 
+cp ../../../Basic_Scalper/core/utils/transformers.py utils
+python ScaterPlot.py BTCUSDT.csv -label 0 1
+python ScaterPlot.py BTCUSDT.csv -label 0 1 
+head -n 1 BTCUSDT.csv
+cp ../../../Basic_Scalper/core/data/crypto/BTCUSDT/1m/BTCUSDT_23-24.csv .
+mv BTCUSDT.csv BTCUSDT_1d.csv
+mv BTCUSDT_23-24.csv BTCUSDT_1m.csv
+cd Desktop/Basic_Scalper
+python db_manager.py -h
+head -n 10 crypto/BTCUSDT/1d/BTCUSDT_1d.csv
+cd ../../../LibX/
+mkdir DataViz
+cp ../Gan/Makefile .
+pip pip install pandas
+python ScaterPlot.py
+touch ScaterPlot.py
+touch "1 - Stat descriptive".txt
+touch "2 - Proba avancee".txt
+touch "3 - Stat inferencielles".txt
+touch "4 - Modelisation statistique".txt
+touch "5 - Stat Bayesiennes".txt
+touch "6 - Stat Appliquees".txt
+touch "7 - Theorie des distribution".txt
+touch "8 - Optimisation mathematique".txt
+touch "9 - Techniques avancees et specialisees".txt
+touch exo.txt
+mv ~/Downloads/TRAIN_VLM_TIRAGE_L2.csv .
+mv TRAIN_VLM_TIRAGE_L2.csv test.csv
+pip install pandas matplotlib numpy
+airodump-ng
+airodump-ng wlan0mon
+sudo airodump-ng wlan0
+sudo airodump-ng wlan0mon
+sudo airodump-ng stop wlan0
+sudo airodump-ng stop wlan0mon
+sudo airodump-ng start wlan0
+sudo systemctl restart NetworkManager
+sudo apt install lshw
+lspci | grep -i wireless\
+
+lshw -C network | grep driver\
+
+sudo modinfo b43 | grep 4360\
+
+sudo modinfo brcmfmac | grep 4360\
+
+modprobe
+modprobe -h
+man modprobe
+sudo modprobe -r wl
+sudo modprobe brcmfmac
+iwconfig\
+
+sudo ip link set wlan0 down
+cd Downloads/tor-browser-linux-x86_64-14.0.4
+cd tor-browser
+./start-tor-browser.desktop
+cd Desktop/LibX/DataViz
+git commit -m 'Data Viz'
+cp Gan/Makefile .
+mv Gan/requirements.txt .
+mv Gan core/Gan
+mv DataViz core/DataViz
+mv core/gan.py .
+mv core/train.py .
+ls core -a
+mv core/data .
+pip install -r core/DataViz/requirements.txt
+rm requirements.txt
+ls data/crypto/BTCUSDT/1m
+mv data/crypto/BTCUSDT/1m/BTCUSDT_preprocessed.csv ../../LibX/core/DataViz
+cd Desktop/LibX/core/DataViz
+cd core/DataViz/
+exit()
+nano wpa_supplicant.conf 
+cat wpa_supplicant.conf 
+ifconfig | grep inet
+arp -a
+touch ssh
+ip neigh
+pin 192.168.96.252
+ping 192.168.96.252
+ssh rasp@192.168.96.252
+ssh pie@192.168.96.252
+man ssh
+sudo systemctl start ssh
+sudo systemctl status ssh
+ssh rasp@192.168.96.252 -p
+ssh rasp@192.168.96.252 
+ssh -o PreferredAuthentications=password rasp@192.168.96.252\
+
+ssh rasp@192.168.96.252 -vvv
+git commit -m 'Scaler fixed maybe'
+git commit -m 'CryptoDB'
+rm DataViz/BTCUSDT_preprocessed.csv DataViz/test.csv
+cat DataViz/stats.py
+rm DataViz/stats.py
+git commit -m 'DataViz'
+mv LibX LibX_2
+cp LibX_2/* LibX
+cp LibX_2/* LibX -r
+ls -q
+nano .gitignore
+ls core/Gan
+ls core/Gan/data
+cd Gan
+rm -rf DataViz/__pycache__
+ls Gan
+rm -rf LibX_2
+cd Core
+ls agents/scalers
+cd ../../LibX/core
+touch simulator.py
+cd ../CryptoDB
+mv crypto/BTCUSDT/1d/BTCUSDT_1d.csv ../TradingSimulator
+head -n1 BTCUSDT_1d.csv
+pip install mplfinance
+python simulator.py BTCUSDT_1d.csv
+python simulator.py BTCUSDT_1d.csv -speed 1
+python simulator.py BTCUSDT_1d.csv -speed 3
+python simulator.py BTCUSDT_1d.csv -speed 10
+git commit -m 'TradingSimu'
+sudo sed -i '/winehq/d' /etc/apt/sources.list\
+
+grep -r "wine" /etc/apt/sources.list /etc/apt/sources.list.d/\
+
+cp crypto/BTCUSDT/1d/BTCUSDT_1d.csv ../TradingSimulator
+ls /etc/apt/sources.list.d/\
+
+sudo apt update --allow-releaseinfo-change\
+
+sudo apt update || true\
+
+sudo apt updade
+apt list --upgradable
+sudo apt upgrade
+sudo apt install evdi dkms
+sudo apt-add-repository ppa:displaylink/ppa
+sudo apt search evdi
+sudo apt install evdi-dkms libevdi1\
+
+sudo modprobe evdi
+lsmod | grep evdi
+lsusb
+xrandr
+xrandr --output HDMI-1 --auto\
+
+lsmod | grep evdi\
+
+lsusb | grep DisplayLink\
+
+xrandr --listproviders\
+
+xrandr --addmode DVI-I-1 1920x1080
+sudo systemctl restart displaylink\
+
+lsusb | grep DisplayLink\
+xrandr\
+
+lsusb | grep DisplayLink
+\
+xrandr\
+
+systemctl status displaylink\
+
+dpkg -l | grep displaylink\
+
+sudo apt remove --purge displaylink-driver
+sudo rm -rf /var/lib/DisplayLink
+wget https://www.synaptics.com/sites/default/files/exe_files/2023-09/DisplayLink%20USB%20Graphics%20Software%20for%20Ubuntu5.8-EXE.zip\
+unzip DisplayLink*.zip
+wget https://www.synaptics.com/sites/default/files/exe_files/2023-09/DisplayLink%20USB%20Graphics%20Software%20for%20Ubuntu5.8-EXE.zip
+sudo apt install ./Downloads/synaptics-repository-keyring.deb
+ls ~/Downloads/synaptics-repository-keyring.deb\
+
+cd ~/Downloads
+cd DisplayLink\ USB\ Graphics\ Software\ for\ Ubuntu6.1-EXE
+chmod +x displaylink-driver-6.1.0-17.run
+sudo ./displaylink-driver-6.1.0-17.run
+sudo reboot
+python simulator.py BTCUSDT_1d.csv -step
+python simulator.py BTCUSDT_1d.csv 
+systemctl status displaylink
+sudo systemctl list-units --type=service | grep displaylink\
+
+sudo /etc/init.d/displaylink restart\
+
+sudo systemctl enable displaylink
+sudo find / -name "*displaylink*.service"\
+
+head -n 1 data/crypto/BTCUSDT/1d/BTCUSDT_1d.csv 
+pip install scipy
+cd core/TradingTools
+ls -r core
+ls -R core
+touch setup.py
+rm core/LibX.egg-info -rf
+make clean
+cd Desktop/Basic_Scalper/core
+pip install pickle
+ls data/agents/scalers
+cd Basic_Scalper
+cp data/crypto/BTCUSDT/1d/BTCUSDT_1d.csv .
+mv BTCUSDT_1d.csv db.csv
+cd ../../LibX/core/TradingSimulator
+cp ../../../Basic_Scalper/core/data/agents/BTCUSDT_models.pkl .
+cp ../../../Basic_Scalper/core/data/agents/scalers/BTCUSDT_scaler.pkl .
+ls DataViz
+rm LibX.egg-info -rf
+git commit -m 'push'
+cd ../Basic_Scalper
+cd core/TradingSimulator
+cp ../../../data/agents/BTCUSDT_models.pkl .
+cp ../../../data/agents/scalers/BTCUSDT_scaler.pkl .
+cp ../../../data/crypto/BTCUSDT/1d/BTCUSDT_1d.csv .
+python simulator.py BTCUSDT_1d.csv BTCUSDT_models.pkl BTCUSDT_scaler.pkl
+cd .. && make reset && cd core
+head -n 1 db_p.csv
+head -n 5 db_p.csv
+rm BTCUSDT_1d.csv
+cp ../../../data/agents/BTCUSDT_models.pkl ../../../data/agents/scalers/BTCUSDT_scaler.pkl .
+head -n 2 db_p.csv
+cd TradingSimulator
+cp ../../../db_p.csv .
+python simulator.py db_p.csv BTCUSDT_models.pkl BTCUSDT_scaler.pkl
+ls data/agents
+cat df_test
+cat df_test.csv
+git commit -m 'Trading Sim'
+cd Basic_Scalper/core
+python train.py 
+rm crypto -rf
+ls crypto/BTCUSDT
+cd crypto/BTCUSDT/1d
+head -n 2 df_test.csv
+cd LibX/core/TradingSimulator
+rm BTCUSDT_*
+rm db_p.csv
+cp ../../../df_test.csv ../../../data/agents/BTCUSDT_models.pkl ../../../data/agents/scalers/BTCUSDT_scaler.pkl .
+head -n 1 df_test.csv
+python simulator.py df_test.csv BTCUSDT_models.pkl BTCUSDT_scaler.pkl
+python simulator.py df_test.csv BTCUSDT_models.pkl BTCUSDT_scaler.pkl -speed 0.2
+python simulator.py df_test.csv BTCUSDT_models.pkl BTCUSDT_scaler.pkl -speed 0.6
+python simulator.py df_test.csv BTCUSDT_models.pkl BTCUSDT_scaler.pkl -speed 0.9
+rm df_test.csv
+python train.py -crossval
+python train.py
+rm df_test.csv df_train.csv
+git commit -m 'fukin hell' 
+curl -X POST "http://localhost:8001/train" \\
+-H "Content-Type: multipart/form-data" \\
+-F "file=@/home/josh/Desktop/Sentinelle/TRAIN_VLM_TIRAGE_L2.csv" \\
+-F "equipement_name=train2" \\
+-F "selected_models=[\"Decision Tree\", \"Random Forest\"]" 
+curl -X POST "http://localhost:8000/train" \\
+-H "Content-Type: multipart/form-data" \\
+-F "file=@/home/josh/Desktop/Sentinelle/TRAIN_VLM_TIRAGE_L2.csv" \\
+-F "equipement_name=train2" \\
+-F "selected_models=[\"Decision Tree\", \"Random Forest\"]" 
+cd models
+ls train2
+ls train2/Debit\ fumees
+cat train2/Debit\ fumees/Debit\ fumees_test_results.csv
+cls -R
+mv pages/venv ..
+rm models/train2 -rf
+rm -rf /pages/__pycache__:
+rm -rf /pages/__pycache__
+rm -r /pages/__pycache__
+rm -r pages/__pycache__
+mv ../venv pages/ -r
+mv ../venv pages/
+mv requirements.txt ..
+mv info_requete.txt ..
+mv venv ..
+python train.py ../TRAIN_VLM_TIRAGE_L2.csv ventilo
+curl -X POST "http://localhost:8000/train" \\
+-H "Content-Type: multipart/form-data" \\
+-F "file=@/home/josh/Desktop/Sentinelle/TRAIN_VLM_TIRAGE_L2.csv" \\
+-F "equipment_name=train2" \\
+-F "selected_models=[\"Decision Tree\", \"Random Forest\"]" 
+python train.py /home/josh/Desktop/Sentinelle/TRAIN_VLM_TIRAGE_L2.csv ventilo
+python train.py /home/josh/Desktop/Sentinelle/TRAIN_VLM_TIRAGE_L2.csv ventilo -models "Decision Tree" "Random Forest"
+python train.py /home/josh/Desktop/Sentinelle/TRAIN_VLM_TIRAGE_L2.csv ventilo -models "Linear Regression" "Ridge Regression" "Lasso Regression" "Elastic Net"
+python train.py /home/josh/Desktop/Sentinelle/TRAIN_VLM_TIRAGE_L2.csv ventilo -models "Linear Regression" "Ridge Regression" "Lasso Regression" "Elastic Net" "Decision Tree" 
+python train.py /home/josh/Desktop/Sentinelle/TRAIN_VLM_TIRAGE_L2.csv ventilo -models "Linear Regression" "Ridge Regression" "Lasso Regression" "Elastic Net" "Decision Tree" "Random Forest"
+python train.py /home/josh/Desktop/Sentinelle/TRAIN_VLM_TIRAGE_L2.csv ventilo -models "Linear Regression" "Ridge Regression" "Lasso Regression" "Elastic Net" "Decision Tree" "Random Forest" "Gradient Boosting"
+python train.py /home/josh/Desktop/Sentinelle/TRAIN_VLM_TIRAGE_L2.csv ventilo -models "Linear Regression" "Ridge Regression" "Lasso Regression" "Elastic Net" "Decision Tree" "Random Forest" "Gradient Boosting" "AdaBoost" 
+python train.py /home/josh/Desktop/Sentinelle/TRAIN_VLM_TIRAGE_L2.csv ventilo -models "Linear Regression" "Ridge Regression" "Lasso Regression" "Elastic Net" "Decision Tree" "Random Forest" "Gradient Boosting" "AdaBoost" "Bagging"
+python train.py /home/josh/Desktop/Sentinelle/TRAIN_VLM_TIRAGE_L2.csv ventilo -models "Linear Regression" "Ridge Regression" "Lasso Regression" "Elastic Net" "Decision Tree" "Random Forest" "Gradient Boosting" "AdaBoost" "Bagging" "SVR"
+python train.py /home/josh/Desktop/Sentinelle/TRAIN_VLM_TIRAGE_L2.csv ventilo -models "Linear Regression" "Ridge Regression" "Lasso Regression" "Elastic Net" "Decision Tree" "Random Forest" "Gradient Boosting" "AdaBoost" "Bagging" "SVR" "KNeighbors"
+python train.py /home/josh/Desktop/Sentinelle/TRAIN_VLM_TIRAGE_L2.csv ventilo -models "Linear Regression" "Ridge Regression" "Lasso Regression" "Elastic Net" "Decision Tree" "Random Forest" "Gradient Boosting" "AdaBoost" "Bagging" "SVR" "KNeighbors" "XGBoost"\
+
+python train.py /home/josh/Desktop/Sentinelle/TRAIN_VLM_TIRAGE_L2.csv ventilo -models "Linear Regression" "Ridge Regression" "Lasso Regression" "Elastic Net" "Decision Tree" "Random Forest" "XGBoost"\
+
+python train.py /home/josh/Desktop/Sentinelle/TRAIN_VLM_TIRAGE_L2.csv ventilo -models  "XGBoost"\
+
+head -n 1 ../TRAIN_VLM_TIRAGE_L2.csv
+python train.py /home/josh/Desktop/Sentinelle/TRAIN_VLM_TIRAGE_L2.csv ventilo -models  "XGBoost" -filters "Vitesse Moteur"\
+
+python train.py /home/josh/Desktop/Sentinelle/TRAIN_VLM_TIRAGE_L2.csv ventilo -models  "Linear Regression"\
+
+curl -X POST "http://localhost:8000/train" \\
+-H "Content-Type: multipart/form-data" \\
+-F "file=@/home/josh/Desktop/Sentinelle/TRAIN_VLM_TIRAGE_L2.csv" \\
+-F "equipment_name=train2" \\
+-F "selected_models=[\"Decision Tree\", \"Random Forest\"]" \\
+-F "filters={'Intensite moteur': [\"Greater than\", 200]}"
+curl -X POST "http://localhost:8000/train" \\
+-H "Content-Type: multipart/form-data" \\
+-F "file=@/home/josh/Desktop/Sentinelle/TRAIN_VLM_TIRAGE_L2.csv" \\
+-F "equipment_name=train2" \\
+-F 'selected_models=["Decision Tree","Random Forest"]' \\
+-F 'filters={"Intensite moteur": ["Greater than", 200], "Temperature palier avant": ["Less than", 60]}'\
+
+python train.py /home/josh/Desktop/Sentinelle/TRAIN_VLM_TIRAGE_L2.csv ventilo -models  "Linear Regression"
+python train.py /home/josh/Desktop/Sentinelle/TRAIN_VLM_TIRAGE_L2.csv ventilo -models  "Linear Regression" -filters "Vitesse Moteur"\
+
+python train.py /home/josh/Desktop/Sentinelle/TRAIN_VLM_TIRAGE_L2.csv ventilo -models  "Linear Regression" -filters "Vitesse moteur"\
+
+cd Desktop/LibX
+mv ../Makefile .
+mv Makefile ..
+mv setup.py ..
+mv core/* .
+rm -r core
+touch */__init__.py
+ls CryptoDB
+touch CryptoDB/__init__.py
+touch DataViz/__init__.py
+touch Gan/__init__.py
+touch TradingSimulator/__init__.py
+touch TradingTools/__init__.py
+mv ../setup.py .
+sudo apt install docker
+docker-compose --version
+sudo apt update && sudo apt upgrade -y\
+
+sudo apt install -y apt-transport-https ca-certificates curl software-properties-common\
+
+curl -fsSL https://download.docker.com/linux/debian/gpg | sudo tee /usr/share/keyrings/docker-archive-keyring.gpg > /dev/null\
+
+echo "deb [arch=$(dpkg --print-architecture) signed-by=/usr/share/keyrings/docker-archive-keyring.gpg] https://download.docker.com/linux/debian $(lsb_release -cs) stable" | sudo tee /etc/apt/sources.list.d/docker.list > /dev/null\
+
+docker 
+sudo apt install -y docker-io
+echo "deb [arch=$(dpkg --print-architecture) signed-by=/usr/share/keyrings/docker-archive-keyring.gpg] https://download.docker.com/linux/debian bookworm stable" | sudo tee /etc/apt/sources.list.d/docker.list > /dev/null\
+
+sudo apt install -y docker-ce docker-ce-cli containerd.io
+sudo apt update --fix-missing
+sudo apt upgrade -y
+sudo nano /etc/apt/sources.list
+sudo apt clean
+sudo apt full-upgrade --fix-missing\
+
+sudo apt install -y docker-ce docker-ce-cli containerd.io\
+
+docker --version
+docker load -i rest-api-sentinelle.tar
+docker build -t sentinelle .
+sudo docker build -t sentinelle .
+sudo docker images
+docker run -p 8000:8000 sentinelle
+sudo docker run -p 8000:8000 sentinelle
+sudo docker build -t rest-api-sentinelle .
+sudo docker run -p 8000:8000 rest-api-sentinelle
+sudo docker run -d 8000:8000 rest-api-sentinelle
+docker images
+pip install streamlit
+python main.py
+lspid
+psaux
+ps aux
+ps aux | grep 8000
+sudo docker stop ecstatic_noether
+docker pss
+sudo docker system prune - af
+uvicorn main:app --reload\
+
+sudo uvicorn main:app --reload\
+
+pip freeze
+uvicorn main:app --host 0.0.0.0 --port 8000
+wich pip
+which pip
+which python
+pip list | grep scikit\
+
+python -m uvicorn main:app --host 0.0.0.0 --port 8000\
+
+mv pages/main.py pages/detect_anomalies.py pages/define_and_train.py core
+rm -rf pages
+rm -rf models
+rm info_requete.txt
+rm train.py
+cp ../../Basic_Scalper/Makefile .
+cat ../REST-API-SENTINELLE/train.py
+cp ../../TRAIN_VLM_TIRAGE_L2.csv .
+python define_and_train.py TRAIN_VLM_TIRAGE_L2.csv ventilo
+ls models/ventilo
+ls models/ventilo/Debit\ fumees
+python define_and_train.py TRAIN_VLM_TIRAGE_L2.csv ventilo -filters "Vitesse moteur"
+ls models -R
+mv define_and_train.py train.py
+mv detect_anomalies.py predict.py
+pip install altair_viewer
+pip install -U altair_viewer
+pip install --upgrade altair_viewer\
+
+pip show altair_viewer
+pip list --outdated
+pip install altair_viewer==4.17.0
+pip install IPython\
+
+rm chart.html
+rm -rf results
+python predict.py TRAIN_VLM_TIRAGE_L2.csv ventilo
+rm main.py
+cat results.json
+mv TRAIN_VLM_TIRAGE_L2.csv dataframes
+cd results/ventilo
+open chart.html
+open results/ventilo/chart.html
+python predict.py dataframes/TRAIN_VLM_TIRAGE_L2.csv ventilo
+python train -h
+python train.py -h
+python train.py dataframes/TRAIN_VLM_TIRAGE_L2.csv ventilo2 -filters 'Vitesse moteur'
+python predict.py dataframes/TRAIN_VLM_TIRAGE_L2.csv ventilo2
+ls models/ventilo2
+cd Desktop/Sentinelle/sentinelle_models
+python train.py dataframes/TRAIN_VLM_TIRAGE_L2.csv ventilo2
+python train.py dataframes/TRAIN_VLM_TIRAGE_L2.csv ventilo2 -grid_search
+python train.py dataframes/TRAIN_VLM_TIRAGE_L2.csv ventilo2 -models 'Random Forest' 'Decision Tree'
+python train.py dataframes/TRAIN_VLM_TIRAGE_L2.csv ventilo2 -models 'Random Forest' 'Decision Tree' -grid_search
+head -n 1 normal.csv
+git clone git@github.com:jtoulous/Anomalie_Sentinelle.git
+rm -rf Anomalie_Sentinelle
+cp ../sentinelle_models/Makefile .
+make venv
+touch train.py
+touch predict.py
+mkdir data/models
+mkdir data/results
+rm -rf data/results
+cat ../../sentinelle_models/core/train.py
+touch utils/tools.py
+touch utils/feature_engineering.py
+cat ../../sentinelle_models/core/LibX/core/DataViz/data/feature_engineering.py
+touch utils/models.py
+cp ../../sentinelle_models/core/utils/metrics.py utils
+cp ../../sentinelle_models/core/dataframes/anormal.csv ../../sentinelle_models/core/dataframes/normal.csv .
+mv anormal.csv normal.csv data
+rm -rf data/data
+python train.py data/normal.csv
+cp ../../sentinelle_models/core/dataframes/TRAIN_VLM_TIRAGE_L2.csv .
+mv TRAIN_VLM_TIRAGE_L2.csv data/VLM.csv
+git commit -m 'train.py functionnal, needs grid search + feature engineering'
+ls data/test1/ -R
+touch utils/filter.py
+ls data/home
+ls data/home/josh/Desktop
+rm -rf data/home
+ls data/test1/results/Vi
+ls data/test1/results/Vitesse\ moteur
+python train.py data/VLM.csv test1 -filter
+python train.py data/normal test1
+rm motor.csv
+cd LibX/core
+cp ../../../electrics.csv ../../../motor.csv ../../../electrics.csv ../../../normal.csv .
+cp ../../../hydraulics.csv .
+python train.py data/VLM.csv test1 -grid_search
+rm TEST_VLM_TIRAGE_L2.csv TRAIN_VLM_TIRAGE_L2.csv VLM_TIRAGE_L2.csv
+cp AS_pompe AS_pompe_nologs
+cp AS_pompe AS_pompe_nologs -r
+cd AS_pompe_nologs
+ls data/test1 -r
+ls data/test1 -R
+pip freeze > ../requirements.txt
+python train.py data/VLM.csv test1
+Cclear
+git commit -m 'train.py...'
+cp AS_pompe AS_pompe_save
+touch utils/agent.py
+cd Desktop/Sentinelle/
+python train.py data/normal.csv test1 -filter
+cd ../../AS_pompe_save
+python predict.py data/normal.csv data/test1
+python train.py data/VLM.csv test2
+python predict.py data/VLM.csv test2
+rm -rf AS_pompe_nologs
+mv AS_pompe\ \(Copy\) AS_pompe_2.0
+git commit -m 'predict.py...'
+rm CWRU_48k_load_1_CNN_data
+rm CWRU_48k_load_1_CNN_data -r
+mv ~/Downloads/feature_time_48k_2048_load_1.csv .
+rm feature_time_48k_2048_load_1.csv motor.csv electrics.csv hydraulics.csv
+rm *.csv
+cp ../../../*.csv .
+rm VLM.csv
+cp ../../../a_*.csv .
+touch import.py
+cd Desktop/Sentinelle/AS_pompe/core/data/LibX/core/DataViz
+python train.py data/anormal.csv test1
+git commit -m 'predict ....'
+python train.py data/normal.csv test1
+python train.py data/normal.csv test1 -subagent motor data/motor.csv
+cp AS_pompe AS_pompe_save -r
+touch build_subagents_df.py
+python build_subagents_df.py
+cat test.py
+rm test.py
+rm build_subagents_df.py 
+git commit -m 'cleaning'
+cp ../../../Basic_Scalper/core/data/crypto/BTCUSDT/1d/BTCUSDT_1d.csv .
+cd data/LibX/core
+ls TradingTools
+cd TradingTools
+cp ../../../../BTCUSDT_1d.csv .
+python test.py
+cd ../
+cp data/LibX/core/TradingTools/btc.csv .
+python train.py btc.csv btc
+git commit -m '+ pair'
+git commit -m 'imports'
+cd Sentinelle/AS_pompe/core/data
+rm BTCUSDT_1d.csv btc.csv
+. ../
+. ../virtualEnv
+python train.py data/normal.csv test1 -subagent motor data/n_motor.csv -subagent hydro data/n_hydro.csv -subagent elec data/n_elec.csv
+python predict.py data/normal.csv test1 -subagent motor data/n_motor.csv -subagent hydro data/n_hydro.csv -subagent elec data/n_elec.csv
+python train.py data/normal.csv test1 -subagent Motor data/n_motor.csv -subagent Hydraulics data/n_hydro.csv -subagent Electrics data/n_elec.csv
+python predict.py data/anormal.csv test1 -subagent motor data/a_motor.csv -subagent hydro data/a_hydro.csv -subagent elec data/a_elec.csv
+python predict.py data/anormal.csv test1 -subagent Motor data/a_motor.csv -subagent Hydraulics data/a_hydro.csv -subagent Electrics data/a_elec.csv
+head -n 10 data/normal.csv
+head -n 10 data/n_motor.csv
+head -n 10 data/n_hydro.csv
+head -n 10 data/n_elec.csv
+rm -rf data/btc data/test1
+git commit -m 'diagrams'
+pip install seaborn
+cd LibX/core/DataViz
+. ../../virtualEnv/bin/activate
+head -n 10 all_features.csv
+mv ../../../../all_features.csv .
+touch config.yaml
+git commit -m '1.0 done'
+rm AS_pompe_2.0 -rf
+cp AS_pompe AS_pompe_2_0 -r
+cd AS_pompe_2_0
+cp ../../config.yaml .
+ls data/test1/results
+ls data/test1/results/Electrics
+ls data/test1/results/Motors
+python train.py data/normal.csv test1 config.yaml
+ls data/test1
+cat data/test1/conf.yaml
+python predict.py data/anormal.csv test1
+python predict.py data/normal.csv test1
+cat data/normal.csv
+python predict.py data/preprocessed.csv test1
+python preprocess.py data/anormal.csv data/a_preprocessed.csv
+python preprocess.py data/normal.csv data/n_preprocessed.csv
+mv preprocess.py data
+python predict.py data/a_preprocessed.csv test1
+python train.py data/preprocessed.csv test1 config.yaml
+git commit -m 'conf files added'
+cd Desktop/Sentinelle/AS_pompe/core/
+python train.py data/n_preprocessed.csv test1 config.yaml -filters
+rm data/test1/prediction_results -rf
+python predict.py data/n_preprocessed.csv test1
+mv data/preprocess.py .
+git commit -m 'clean + opti'
+unzip archive.zip
+cd ~/Desktop
+mkdir CWRU
+cd CWRU
+mv ~/Downloads/archive.zip .
+mv ~/Downloads/archive\(1\).zip .
+unzip archive\(1\).zip
+ls | grep '*.mat'
+ls | grep *.mat
+ls | grep "*.mat"
+ls | grep mat
+rm archive\(1\).zip
+ls 
+ls raw | grep "*.mat"
+ls raw | grep mat
+touch mat_to_csv.py
+cd raw
+mv ../mat_to_csv.py .
+python mat_to_csv.py B007_1_123.mat B007_1_123.csv
+python mat_to_csv.py Time_Normal_1_098.mat B007_1_123.csv
+python mat_to_csv.py B021_1_227.mat B007_1_123.csv
+cd Sentinelle
+rm -rf AS_pompe_save
+cd AS_pompe
+git commit -m 'adding dogstrings'
+cd Sentinelle/AS_pompe
+cp config.yaml config_ts.yaml
+cp AS_pompe AS_pompe_TS -r
+mv AS_pompe AS_pompe_3_0
+cd Desktop/Sentinelle/AS_pompe_2_0
+pip install yaml
+. virtualEnv/bin/activate
+cd AS_pompe_TS
+python train.py data/n_preprocessed.csv test1 config.yaml
+rm -rf virtualEnv
+pip install statsmodels
+pip install tensorflow
+rm struct.png
+mkdir Master_Trader_2.0
+cd Master_Trader_2.0
+cp ../Sentinelle/AS_pompe_3_0/Makefile .
+git clone git@github.com:jtoulous/LibX.git
+python db_manager.py -crypto BTCUSDT -timeframes 1d -build
+mkdir data
+mv LibX/CryptoDB/crypto data
+cd crypto
+ls BTCUSDT
+c
+cd utils
+cp ../LibX/TradingTools/indicators.py .
+cd ../Sentinelle/AS_pompe_TS/core
+. ../virtualEnv/bin/activate
+rm -rf data/test1
+python train.py data/n_preprocessed.csv test1 config_ts.yaml
+python predict.py config_ts.yaml 
+git clone git@github.com:jtoulous/Agentic_Worflow.git
+cd Desktop/Master_Trader_2.0/core
+python preprocess.py
+cp Sentinelle/AS_pompe_TS .
+cp Sentinelle/AS_pompe_TS . -r
+cd Sentinelle/AS_pompe_TS/core
+cp ../../../Master_Trader_2.0/core/data/preprocessed.csv data
+touch conf_btc.yaml
+git clone git@github.com:jtoulous/AS_pompe.git
+git commit -m 'time series' 
+python train.py config_ts.yaml
+s
+python train.py config_pump.yaml -grid_search
+python preprocess.py data/to_test/PumpStation_1.1.4.3.40_test.csv data/to_test/test.csv
+python predict.py config_pump.yaml
+cd data/LibX/core/DataViz
+cd data/LibX
+cd DataViz
+cp ../../to_test/PumpStation_1.1.4.3.40_train.csv .
+. ../../../../venv/bin/activate
+python preprocess.py data/to_test/PumpStation_1.1.4.3.40_train.csv data/to_test/train.csv
+python preprocess.py data/to_test/PumpStation_1.1.4.3.40_train.csv data/to_test/train_iqr.csv
+python train.py config_pump.yaml
+cd data/LibX/DataViz
+head -n 10 PumpStation_1.1.4.3.40_train.csv
+cp ../../to_test/train.csv .
+cp ../../to_test/train_iqr.csv .
+python import.py
+mkdir server
+touch server/main.py
+mkdir server/templates
+mkdir server/static
+touch server/templates/index.html
+ls server
+ls -R server
+touch dockerfile
+mv data ..
+mv dockerfile Dockerfile
+touch requirements.txt
+docker run -d -p 8000:8000 hyperflow
+sudo docker build -t hyperflow .\
+
+mv HyperFlow tmp_HP
+cp tmp_HP/* HyperFlow -r
+ls HyperFlow
+ls -R HyperFlow
+rm -rf tmp_HP
+git commit -m 'server setup'
+docker build -t hyperflow .
+git commit -m 'index'
+cat ../Master_trader/alpha_01/Makefile 
+la
+cp Hp_broken/Makefile HyperFlow
+rm -rf ../CWRU ../CWRU_48k_load_1_CNN_data.npz
+cd Desktop/Hyperflow_react
+rm -rf frontend/*
+npx create-react-app .
+curl -fsSL https://raw.githubusercontent.com/nvm-sh/nvm/v0.39.4/install.sh | bash\
+
+source ~/.bashrc
+export NVM_DIR="$HOME/.nvm"\
+[ -s "$NVM_DIR/nvm.sh" ] && \. "$NVM_DIR/nvm.sh"\
+
+command -v nvm\
+
+nvm install --lts\
+nvm use --lts\
+
+node -v\
+npm -v\
+
+cd ~/Desktop/Hyperflow_react/frontend\
+
+mkdir HyperFlow_graphical
+cd HyperFlow_graphical
+cp ../HyperFlow/server/templates/build_flow_old.html ../HyperFlow/server/templates/index.html .
+mkdir templates
+touch Hyperflow.py
+mv index.html templates
+mv build_flow_old.html templates/build_flow.html
+ls templates
+cp ../HyperFlow/server/static/build_flow/script.js ../HyperFlow/server/static/build_flow/styles.css .
+mkdir static/build_flow static/index
+mv script.js static/build_flow
+mv styles.css static/build_flow
+ls static
+cp ../HyperFlow/server/static/index/script.js ../HyperFlow/server/static/index/styles.css static/index
+mv Hyperflow.py static templates core/ -r
+mv Hyperflow.py static templates core/ 
+pip install pywebview
+pip uninstall pywebview\
+
+pip install pywebview\
+
+python Hyperflow.py
+pip list
+cd ../Hyperflow_react
+cat src/App.css
+cat src/App.js
+cp frontend/src/App.css frontend/src/App.js .
+rm - rf frontend
+npx create-react-app .\
+
+rm App.js App.css
+mv ../../App.js ../../App.css .
+rm index.css index.js setupTests.js reportWebVitals.js
+ls public
+cat public/index.html
+mkdir components
+cd components
+touch Home.js Train.js Predict.js Preprocess.js Visualize.js
+mkdir BuildFlow
+mkdir Home Predict Preprocess Train Visualize
+mv BuildFlow.js BuildFlow
+mv Home.js Home
+mv Predict.js Predict
+mv Preprocess.js Preprocess
+mv Train.js Train
+mv Visualize.js Visualize
+rm HyperFlow-broken HyperFlow_graphical Hyperflow_react -rf 
+chmod 777 HyperFlow-broken
+rm -rf HyperFlow-broken
+man chmod
+chmod 777 HyperFlow-broken -R
+sudo rm -rf HyperFlow-broken
+mv ~/Downloads/config_page.html ~/Downloads/styles.css HyperFlow
+cp ../Agentic_Workflow/core/data . -r
+cp ../Agentic_Workflow/core/preprocess.py .
+mv config_page.html styles.css preprocess.py data core/
+cd HyperFlow/core
+python preprocess.py data/test_data/data_2023.csv data
+rm data/test_data/test.csv data/test_data/train.csv
+touch config_generator.py
+mkdir pages
+mv config_page.html styles.css pages
+ls pages
+mv pages/styles.css pages/config_page_styles.css
+chmod 777 Agentic_Workflow -R
+pip install altair
+pip install matplotlib scipy pandas
+pip install xgboost
+pip install catboost
+pip installl lightgbm
+pip install lightgbm
+python train.py config.yaml
+python predict.py config.yaml data/test.csv
+mv data/dataframes
+mkdir workflows
+rm dataframes/test_1 -rf
+mv pages utils/
+rm preprocess.py
+cat config.yaml
+sl
+cd data
+python config_generator.py
+cd REST-API-SENTINELLE\  
+mkdir result
+cd result
+python -c "import sklearn; print(sklearn.__version__)"
+venv/bin/uvicorn main:app --reload --host 0.0.0.0 --port 8000\
+
+pip install requirements.txt uirements.txt
+pip install requirements.txt
+cd Desktop/bug_neom
+cd REST-API-SENTINELLE
+mv TRAIN_DubaPS_Pump1\ 1.csv TRAIN_Dubai_1.csv
+cd bug_neom
+sudo chmod 700 TRAIN_Dubai_1.csv 
+sudo chmod 755 TRAIN_Dubai_1.csv 
+curl -X POST "http://localhost"
+curl -X POST "http://localhost:8001/train" \\
+-H "Content-Type: multipart/form-data" \\
+-F "file=@/home/josh/Desktop/bug_neom/TRAIN_DubaPS_Pump1 1.csv"
+curl -X POST "http://localhost:8001/train" \\
+-H "Content-Type: multipart/form-data" \\
+-F "file=@/home/josh/Desktop/bug_neom/TRAIN_DubaPS_Pump1 1.csv" \ 
+curl -X POST "http://localhost:8001/train" \\
+-H "Content-Type: multipart/form-data" \\
+-F "file=@/home/josh/Desktop/bug_neom/TRAIN_Dubai_1.csv" \\
+-F 'selected_models=["Decision Tree", "Random Forest"]'
+curl -X POST "http://localhost:8000/train" \\
+-H "Content-Type: multipart/form-data" \\
+-F "file=@/home/josh/Desktop/bug_neom/TRAIN_Dubai_1.csv" \\
+-F 'selected_models=["Decision Tree", "Random Forest"]'
+curl -X POST "http://localhost:8000/train" \\
+-H "Content-Type: multipart/form-data" \\
+-F "file=@/home/josh/Desktop/bug_neom/TRAIN_Dubai_1.csv" \\
+-F 'selected_models=["Decision Tree", "Random Forest"]'\\
+-F "equipment_name=test1"
+curl -X POST "http://localhost:8000/train" \\
+-H "Content-Type: multipart/form-data" \\
+-F "file=@/home/josh/Desktop/bug_neom/TRAIN_Dubai_1.csv" \\
+-F 'selected_models=["Decision Tree", "Random Forest"]'\\
+-F "equipment_name=test1"\\
+
+curl -X POST "http://localhost:8000/detect" \\
+-H "Content-Type: multipart/form-data" \\
+-F "file=@/home/josh/Desktop/bug_neom/2025032706_DubaPS_Pump1_CleanData.csv" \\
+-F "equipment_name=test1" \\
+
+curl -X POST "http://localhost:8000/detect" \\
+-H "Content-Type: multipart/form-data" \\
+-F "file=@/home/josh/Desktop/bug_neom/TRAIN_Dubai_1.csv" \\
+-F "equipment_name=test1" \\
+
+sudo docker logs blissful_aryabhata
+curl -X POST "http://localhost:8000/detect" \\
+-H "Content-Type: multipart/form-data" \\
+-F "file=@/home/josh/Desktop/bug_neom/2025032706_DubaPS_Pump1_CleanData.csv" \\
+-F "equipment_name=test1"\
+
+touch boloss.py
+curl -X POST "http://localhost:8000/train" \\
+-H "Content-Type: multipart/form-data" \\
+-F "file=@/home/josh/Desktop/bug_neom/TRAIN_Dubai_1.csv" \\
+-F "equipment_name=test1" \\
+-F 'selected_models=["Decision Tree", "Random Forest"]'
+rm -rf HyperFlowOld
+rm -rf AS_pompe AS_pompe_TS
+rm problemo.png
+mv HyperFlow HyperFlow_old
+pwd
+touch utils/predict.py
+cd ../../bug_neom
+curl -X POST "http://localhost:8000/train" \\
+-H "Content-Type: multipart/form-data" \\
+-F "file=@/home/josh/Desktop/bug_neom/train_dub_no_col.csv" \\
+-F "equipment_name=train3" \\
+-F 'selected_models=["Decision Tree","Random Forest"]' \\
+
+curl -X POST "http://localhost:8000/detect" \\
+-H "Content-Type: multipart/form-data" \\
+-F "file=@/home/josh/Desktop/bug_neom/2025032706_DubaPS_Pump1_CleanData.csv" \\
+-F "equipment_name=train3"\
+
+python boloss.py
+curl -X POST "http://localhost:8000/train" \\
+-H "Content-Type: multipart/form-data" \\
+-F "file=@/home/josh/Desktop/bug_neom/train_dub_no_col.csv" \\
+-F "equipment_name=train4" \\
+-F 'selected_models=["Decision Tree","Random Forest"]' \\
+
+curl -X POST "http://localhost:8000/detect" \\
+-H "Content-Type: multipart/form-data" \\
+-F "file=@/home/josh/Desktop/bug_neom/2025032706_DubaPS_Pump1_CleanData.csv" \\
+-F "equipment_name=train4"\
+
+curl -X POST "http://localhost:8000/train" \\
+-H "Content-Type: multipart/form-data" \\
+-F "file=@/home/josh/Desktop/bug_neom/TRAIN_Dubai_1.csv" \\
+-F "equipment_name=train5" \\
+-F 'selected_models=["Decision Tree","Random Forest"]' \\
+
+curl -X POST "http://localhost:8000/detect" \\
+-H "Content-Type: multipart/form-data" \\
+-F "file=@/home/josh/Desktop/bug_neom/train_dub_no_col.csv.csv" \\
+-F "equipment_name=train5"\
+
+chmod 755 train_dub_no_col.csv
+sudo curl -X POST "http://localhost:8000/detect" \\
+-H "Content-Type: multipart/form-data" \\
+-F "file=@/home/josh/Desktop/bug_neom/train_dub_no_col.csv.csv" \\
+-F "equipment_name=train5"\
+
+sudo curl -X POST "http://localhost:8000/detect" \\
+-H "Content-Type: multipart/form-data" \\
+-F "file=@/home/josh/Desktop/bug_neom/train_dub_no_col.csv" \\
+-F "equipment_name=train5"\
+
+curl -X POST "http://localhost:8000/train" \\
+-H "Content-Type: multipart/form-data" \\
+-F "file=@/home/josh/Desktop/bug_neom/TRAIN_Dubai_1.csv" \\
+-F "equipment_name=train5" \\
+-F 'selected_models=["Decision Tree","Random Forest"]' 
+curl -X POST "http://localhost:8000/train" \\
+-H "Content-Type: multipart/form-data" \\
+-F "file=@/home/josh/Desktop/bug_neom/train_dub_no_col.csv" \\
+-F "equipment_name=train5" \\
+-F 'selected_models=["Decision Tree","Random Forest", "XGBoost"]' 
+curl -X POST "http://localhost:8000/train" \\
+-H "Content-Type: multipart/form-data" \\
+-F "file=@/home/josh/Desktop/bug_neom/train_dub_no_col.csv" \\
+-F "equipment_name=train5" \\
+-F 'selected_models=["Decision Tree","Random Forest"]' 
+sudo curl -X POST "http://localhost:8000/detect" \\
+-H "Content-Type: multipart/form-data" \\
+-F "file=@/home/josh/Desktop/bug_neom/2025032706_DubaPS_Pump1_CleanData.csv" \\
+-F "equipment_name=train5"\
+
+curl -X POST "http://localhost:8000/detect" \\
+-H "Content-Type: multipart/form-data" \\
+-F "file=@/home/josh/Desktop/bug_neom/2025032706_DubaPS_Pump1_CleanData.csv" \\
+-F "equipment_name=train5"\
+
+cd ../../HyperFlow
+cd corels
+cp ../../LibX/TradingTools/btc_1d.csv .
+mv btc_1d.csv dataframes
+fg
+OA
+python training.py config.yaml 
+python prediction.py workflows/test_btc -df dataframes/btc_1d.csv 
+git commit -m 'errors details'
+git commit -m 'bye bye XGBoost'
+git commit -m 'update info requete'
+ls results
+cd ../HyperFlow
+head -n 1 data/machine_failure_predictions.csv
+ls data/test
+ls data/test -R
+python training.py data/test data/machine_failure_predictions.csv
+python prediction.py data/test data/machine_failure_predictions.csv
+mv HyperFlow HF
+rm AS_API.zip
+ls HF
+cd HF
+cp HF/* HyperFlow -r
+ls utils
+ls utils/supervised
+git commit -m 'supervised functionnal, needs intensive debug'
+python prediction.py config_machine_failure.yaml
+rm -rf data/test
+python prediction.py data/test -df data/machine_failure_predictions.csv
+python training.py config_machine_failure.yaml
+python mv config_generator.py generate_config.py
+mv config_generator.py generate_config.py
+mv data dataframes
+python prediction.py data/test2 -df data/machine_failure_predictions.csv
+python prediction.py dataframes/test2 -df dataframes/machine_failure_predictions.csv
+rm -rf workflows/data
+python prediction.py workflows/test2 -df dataframes/machine_failure_predictions.csv
+rm config_machine_failure.yaml config_basic.yaml config.yaml
+rm -rf dataframes/test dataframes/test_data
+git commit -m 'about functionnal for trading'
+cd LibX
+cd CryptoDB
+cd ../TradingSimulator
+cd ../TradingTools
+cp ../CryptoDB/crypto . -r
+ls -R crypto
+mv crypto/BTCUSDT/1h/BTCUSDT_1h.csv .
+python 
+touch preprocess.py
+ls ~/Desktop
+ls ~/Desktop/Basic_Scalper
+cat ~/Desktop/Basic_Scalper/core/utils/indicators.py
+cat ~/Desktop/Master_Trader_2.0/core/utils/indicators.py
+rm indicators.py
+cp ~/Desktop/Master_Trader_2.0/core/utils/indicators.py .
+python preprocess.py btcusdt_1h.csv btc_1h.csv
+cp crypto/BTCUSDT/1d/BTCUSDT_1d.csv .
+python preprocess.py BTCUSDT_1d.csv btc_1d.csv
+cd Desktop/HyperFlow/core
+python prediction.py workflows/test_btc -df dataframes/btc_1d.csv
+sudo docker build -t as . 
+sudo docker run -d -p 8000:8000 hyperflow
+curl -X POST "http://localhost:8000/detect" \\
+-H "Content-Type: multipart/form-data" \\
+-F "file=@/home/josh/Desktop/AS_API/2025032706_DubaPS_Pump1_CleanData.csv" \\
+-F "equipment_name=train5"\
+
+sudo docker exec -it as sh
+sudo docker exec -it naughty_borg sh
+sudo docker stop naughty_borg
+rm HyperFlow_old -rf
+mkdir models
+cp ../bug_neom/2025032706_DubaPS_Pump1_CleanData.csv ../AS_API_n_Workflow/train_dub_no_col.csv .
+mv train_dub_no_col.csv train.csv
+mv 2025032706_DubaPS_Pump1_CleanData.csv test.csv
+curl -X POST "http://localhost:8000/train" \\
+-H "Content-Type: multipart/form-data" \\
+-F "file=@/home/josh/Desktop/AS_API/train.csv" \\
+-F "equipment_name=test1" \\
+-F 'selected_models=["Decision Tree","Random Forest"]'\  
+curl -X POST "http://localhost:8000/train" \\
+-H "Content-Type: multipart/form-data" \\
+-F "file=@/home/josh/Desktop/AS_API/train.csv" \\
+-F "equipment_name=test1" \\
+-F 'selected_models=["Decision Tree","Random Forest"]' \  
+curl -X POST "http://localhost:8000/detect" \\
+-H "Content-Type: multipart/form-data" \\
+-F "file=@/home/josh/Desktop/AS_API/2025032706_DubaPS_Pump1_CleanData.csv" \\
+-F "equipment_name=test1"\
+
+curl -X POST "http://localhost:8000/train" \\
+-H "Content-Type: multipart/form-data" \\
+-F "file=@/home/josh/Desktop/AS_API/train.csv" \\
+-F "equipment_name=test1" \\
+-F 'selected_models=["Decision Tree","Random Forest"]' \\
+-F 'filters={"1ce897f2-2c84-46d1-b982-8f7d08739fe0": ["Greater than", -0.08], "1f0716bf-93e6-41c0-a470-a30f03e9d645": ["Greater then", 21.01]}'
+curl -X POST "http://localhost:8000/train" \\
+-H "Content-Type: multipart/form-data" \\
+-F "file=@/home/josh/Desktop/AS_API/train.csv" \\
+-F "equipment_name=test1" \\
+-F 'selected_models=["Decision Tree","Random Forest"]' \\
+-F 'filters={"1ce897f2-2c84-46d1-b982-8f7d08739fe0": ["Greater than", -0.08], "1f0716bf-93e6-41c0-a470-a30f03e9d645": ["Less than", 21.01]}'
+curl -X POST "http://localhost:8000/train" \\
+-H "Content-Type: multipart/form-data" \\
+-F "file=@/home/josh/Desktop/AS_API/train.csv" \\
+-F "equipment_name=test1" \\
+-F 'selected_models=["Decision Tree","Random Forest"]'
+curl -X POST "http://localhost:8000/train" \\
+-H "Content-Type: multipart/form-data" \\
+-F "file=@/home/josh/Desktop/AS_API/train.csv" \\
+-F "equipment_name=test1" \\
+-F 'selected_models=["Decision Tree","Random Forest"]' \\
+-F 'filters={"1ce897f2-2c84-46d1-b982-8f7d08739fe0": ["Greater than", -0.08]}'
+curl -X POST "http://localhost:8000/train" \\
+-H "Content-Type: multipart/form-data" \\
+-F "file=@/home/josh/Desktop/AS_API/train.csv" \\
+-F "equipment_name=test1" \\
+-F 'selected_models=["Decision Tree","Random Forest"]' \\
+-F 'filters={"1ce897f2-2c84-46d1-b982-8f7d08739fe0": ["Less than", 28]}'
+curl -X POST "http://localhost:8000/train" \\
+-H "Content-Type: multipart/form-data" \\
+-F "file=@/home/josh/Desktop/AS_API/train.csv" \\
+-F "equipment_name=test1" \\
+-F 'selected_models=["Decision Tree","Random Forest"]' \\
+-F 'filters={"1ce897f2-2c84-46d1-b982-8f7d08739fe0": ["Less than", 28], "1f0716bf-93e6-41c0-a470-a30f03e9d645": ["Less than", -0.1]}
+curl -X POST "http://localhost:8000/detect" \\
+-H "Content-Type: multipart/form-data" \\
+-F "file=@/home/josh/Desktop/AS_API/test.csv" \\
+-F "equipment_name=test1"\
+
+curl -X POST "http://localhost:8000/train" \\
+-H "Content-Type: multipart/form-data" \\
+-F "file=@/home/josh/Desktop/AS_API/train.csv" \\
+-F "equipment_name=test1" \\
+-F 'selected_models=["Decision Tree","Random Forest"]' \\
+-F 'filters={"1ce897f2-2c84-46d1-b982-8f7d08739fe0": ["Less than", 28], "1f0716bf-93e6-41c0-a470-a30f03e9d645": ["Less than", -0.1]}'
+rm test_filters.py
+touch tools.py
+rm -rf utils
+head -n 1 ~/Desktop/HyperFlow/core/dataframes/machine_failure_predictions.csv
+head -n 2 ~/Desktop/HyperFlow/core/dataframes/machine_failure_predictions.csv
+cd Desktop/AS_API/pages/
+touch test_filters.py
+python test_filters.py
+mv HyperFlow Hyperflow_old
+git clone git@github.com:jtoulous/HyperFlow.git
+rm -rf cours_stat
+rm -rf LibX
+git clone git@github.com:jtoulous/Trading_Indicators.git
+cd Trading_Indicators
+rm -rf Trading_Indicators
+git clone git@github.com:jtoulous/Trading_Tools.git
+mkdir indicators
+mkdir crypto_db
+cp ../Master_Trader_2.0/core/LibX/TradingTools/indicators.py indicators
+cp ../Master_Trader_2.0/core/LibX/CryptoDB/db_manager.py .
+mv db_manager.py crypto_db
+python db_manager.py BTCUSDT -timeframes 1d 1h -build
+pip install pandas scipy scikit-learn
+gti add .
+git commit -m 'reset repo'
+git commit -m 'restore newest version'
+curl -X POST "http://localhost:8000/train" \\
+-H "Content-Type: multipart/form-data" \\
+-F "file=@/home/josh/Desktop/AS_API/train_dub_no_col.csv" \\
+-F "equipment_name=train5" \\
+-F 'selected_models=["Decision Tree","Random Forest"]' 
+curl -X POST "http://localhost:8000/train" \\
+-H "Content-Type: application/octet-stream" \\
+-F "file=@/home/josh/Desktop/AS_API/train.csv" \\
+-F "equipment_name=train5" \\
+-F 'selected_models=["Decision Tree","Random Forest"]' 
+curl -X POST "http://localhost:8000/train" \\
+-H "Content-Type: application/json" \\
+-d '{\
+  "data": "[{\"col1\": \"val1\", \"col2\": \"val2\"}]",\
+  "equipment_name": "train5",\
+  "selected_models": "[\"Decision Tree\", \"Random Forest\"]",\
+  "filters": null\
+}'\
+
+curl -X POST "http://localhost:8000/train" \\
+-F 'data={"col1": "val1", "col2": "val2"}' \\
+-F 'equipment_name=train5' \\
+-F 'selected_models=["Decision Tree", "Random Forest"]'\
+
+rm -rf __pycache__
+ls -r
+curl -X POST "http://localhost:8000/train" \\
+-H "Content-Type: multipart/form-data" \\
+-F "file=@/home/josh/Desktop/AS_API/train.csv" \\
+-F "equipment_name=train5" \\
+-F 'selected_models=["Decision Tree","Random Forest"]' 
+curl -X POST "http://localhost:8000/detect" \\
+-H "Content-Type: multipart/form-data" \\
+-F "file=@/home/josh/Desktop/AS_API/test.csv" \\
+-F "equipment_name=train5"\
+
+curl -X POST "http://localhost:8000/train" \\
+-H "Content-Type: multipart/form-data" \\
+-F "file=@/home/josh/Desktop/AS_API/train.csv" \\
+-F "equipment_name=e1" \\
+-F 'selected_models=["Decision Tree","Random Forest"]' 
+curl -X POST "http://localhost:8000/train" \\
+-H "Content-Type: multipart/form-data" \\
+-F "file=@/home/josh/Desktop/AS_API/train.csv" \\
+-F "equipment_name=e1" \\
+-F 'selected_models=["Linear Regression"]' 
+curl -X POST "http://localhost:8000/detect" \\
+-H "Content-Type: multipart/form-data" \\
+-F "file=@/home/josh/Desktop/AS_API/test.csv" \\
+-F "equipment_name=e1"\
+
+touch test.py
+curl -X POST "http://localhost:8000/detect" \\
+-H "Content-Type: multipart/form-data" \\
+-F "data={'Date': '2024-09-12 07:00:00', 'col1': 26.87, 'col2': -0.08, 'col3': 21.04, 'col4': 0.35, 'col5': 0.57}" \\
+-F "equipment_name=e2"\
+
+curl -X POST "http://localhost:8000/detect_json?equipment_name=e2" \\
+-H "Content-Type: application/json" \\
+-d '{"Date": "2024-09-12 07:00:00", "col1": 26.87, "col2": -0.08, "col3": 21.04, "col4": 0.35, "col5": 0.57}'\
+
+sudo docker exec -it loving_bardeen sh
+sudo docker exec -it condescending_davinci
+sudo docker exec -it condescending_davinci sh
+sudo docker exec -it nifty_benz sh
+sudo docker exec -it admiring_newton sh
+curl -X POST "http://localhost:8000/train" \\
+-H "Content-Type: multipart/form-data" \\
+-F "file=@/home/josh/Desktop/AS_API/train_2.csv" \\
+-F "equipment_name=e2" \\
+-F 'selected_models=["Linear Regression"]' 
+curl -X POST "http://localhost:8000/train" \\
+-H "Content-Type: multipart/form-data" \\
+-F "file=@/home/josh/Desktop/AS_API/train_2.csv" \\
+-F "equipment_name=e2" \\
+-F 'selected_models=["Linear Regression"]' \\
+-F 'filters={"col1": ["Greater than", 26]}'
+cd pages
+curl -X POST "http://localhost:8000/train" \\
+-H "Content-Type: multipart/form-data" \\
+-F "file=@/home/josh/Desktop/AS_API/train.csv" \\
+-F "equipment_name=e2" \\
+-F 'selected_models=["Linear Regression"]' \ 
+head -n 2 train_2.csv
+curl -X POST "http://localhost:8000/train" \\
+-H "Content-Type: multipart/form-data" \\
+-F "file=@/home/josh/Desktop/AS_API/train.csv" \\
+-F "equipment_name=e2" \\
+-F 'selected_models=["Linear Regression"]'
+curl -X POST "http://localhost:8000/train" \\
+-H "Content-Type: multipart/form-data" \\
+-F "file=@/home/josh/Desktop/AS_API/train_2.csv" \\
+-F "equipment_name=e2" \\
+-F 'selected_models=["Linear Regression"]'
+curl -X POST "http://localhost:8000/train" \\
+-H "Content-Type: multipart/form-data" \\
+-F "file_list=@/home/josh/Desktop/AS_API/col1.csv" \\
+-F "file_list=@/home/josh/Desktop/AS_API/col2.csv" \\
+-F "file_list=@/home/josh/Desktop/AS_API/col3.csv" \\
+-F "file_list=@/home/josh/Desktop/AS_API/col4.csv" \\
+-F "file_list=@/home/josh/Desktop/AS_API/col5.csv" \\
+-F "equipment_name=e3" \\
+-F 'selected_models=["Linear Regression"]'
+curl -X POST "http://localhost:8000/detect" \\
+-H "Content-Type: multipart/form-data" \\
+-F 'data={"Date": "2024-09-12 07:00:00", "col1": 26.87, "col2": -0.08, "col3": 21.04, "col4": 0.35, "col5": 0.57}' \\
+-F "equipment_name=e2"\
+
+curl -X POST "http://localhost:8000/train" \\
+-H "Content-Type: multipart/form-data" \\
+-F "file_list=@/home/josh/Desktop/AS_API/train.csv" \\
+-F "equipment_name=e3" \\
+-F 'selected_models=["Linear Regression"]'
+curl -X POST "http://localhost:8000/detect" \\
+-H "Content-Type: multipart/form-data" \\
+-F 'file=@/home/josh/Desktop/AS_API/test.csv' \\
+-F "equipment_name=e3"\
+
+curl -X POST "http://localhost:8000/train" \\
+-H "Content-Type: multipart/form-data" \\
+-F "file=@/home/josh/Desktop/AS_API/train.csv" \\
+-F "equipment_name=e3" \\
+-F 'selected_models=["Linear Regression"]'
+curl -X POST "http://localhost:8000/train" \\
+-H "Content-Type: multipart/form-data" \\
+-F "file=@/home/josh/Desktop/AS_API/train.csv" \\
+-F "equipment_name=e4" \\
+-F 'selected_models=["Linear Regression"]'
+curl -X POST "http://localhost:8000/detect" \\
+-H "Content-Type: multipart/form-data" \\
+-F 'file=@/home/josh/Desktop/AS_API/test.csv' \\
+-F "equipment_name=e4"\
+
+curl -X POST "http://localhost:8000/train" \\
+-H "Content-Type: multipart/form-data" \\
+-F "file=@/home/josh/Desktop/AS_API/col1.csv" \\
+-F "file=@/home/josh/Desktop/AS_API/col2.csv" \\
+-F "file=@/home/josh/Desktop/AS_API/col3.csv" \\
+-F "file=@/home/josh/Desktop/AS_API/col4.csv" \\
+-F "file=@/home/josh/Desktop/AS_API/col5.csv" \\
+-F "equipment_name=e3" \\
+-F 'selected_models=["Linear Regression"]'
+curl -X POST "http://localhost:8000/detect" \\
+-H "Content-Type: multipart/form-data" \\
+-F 'data={"Date": "2024-09-12 07:00:00", "col1": 26.87, "col2": -0.08, "col3": 21.04, "col4": 0.35, "col5": 0.57}' \\
+-F "equipment_name=e3"\
+
+curl -X POST "http://localhost:8000/train" \\
+-H "Content-Type: multipart/form-data" \\
+-F "file=@/home/josh/Desktop/AS_API/col1.csv" \\
+-F "file=@/home/josh/Desktop/AS_API/col2.csv" \\
+-F "file=@/home/josh/Desktop/AS_API/col3.csv" \\
+-F "file=@/home/josh/Desktop/AS_API/col4.csv" \\
+-F "file=@/home/josh/Desktop/AS_API/col5.csv" \\
+-F "equipment_name=e3" \\
+-F 'selected_models=["Linear Regression"]' \\
+-F "grid_search=true"
+curl -X POST "http://localhost:8000/train" \\
+-H "Content-Type: multipart/form-data" \\
+-F "file=@/home/josh/Desktop/AS_API/col1.csv" \\
+-F "file=@/home/josh/Desktop/AS_API/col2.csv" \\
+-F "file=@/home/josh/Desktop/AS_API/col3.csv" \\
+-F "file=@/home/josh/Desktop/AS_API/col4.csv" \\
+-F "file=@/home/josh/Desktop/AS_API/col5.csv" \\
+-F "equipment_name=e3" \\
+-F "grid_search=true"
+curl -fsSL https://deb.librewolf.net/keyring.gpg | gpg --dearmor | sudo tee /usr/share/keyrings/librewolf.gpg > /dev/null\
+
+curl -X POST "http://localhost:8000/train" \\
+-H "Content-Type: multipart/form-data" \\
+-F "files=@/home/josh/Desktop/AS_API/col1.csv" \\
+-F "files=@/home/josh/Desktop/AS_API/col2.csv" \\
+-F "files=@/home/josh/Desktop/AS_API/col3.csv" \\
+-F "files=@/home/josh/Desktop/AS_API/col4.csv" \\
+-F "files=@/home/josh/Desktop/AS_API/col5.csv" \\
+-F "equipment_name=e3" \\
+
+curl -X POST "http://localhost:8000/train" \\
+-H "Content-Type: multipart/form-data" \\
+-F "file=@/home/josh/Desktop/AS_API/col1.csv" \\
+-F "file=@/home/josh/Desktop/AS_API/col2.csv" \\
+-F "file=@/home/josh/Desktop/AS_API/col3.csv" \\
+-F "file=@/home/josh/Desktop/AS_API/col4.csv" \\
+-F "file=@/home/josh/Desktop/AS_API/col5.csv" \\
+-F "equipment_name=e3" \\
+
+curl -X POST "http://localhost:8000/train" \\
+-H "Content-Type: multipart/form-data" \\
+-F "file=@/home/josh/Desktop/AS_API/col1.csv" \\
+-F "file=@/home/josh/Desktop/AS_API/col2.csv" \\
+-F "equipment_name=e3" \\
+
+curl -X POST "http://localhost:8000/train" \\
+-H "Content-Type: multipart/form-data" \\
+-F "file=@/home/josh/Desktop/AS_API/col1.csv" \\
+-F "equipment_name=e3" \\
+
+curl -X POST "http://localhost:8000/train" \\
+-H "Content-Type: multipart/form-data" \\
+-F "file=@/home/josh/Desktop/AS_API/train.csv" \\
+-F "equipment_name=e3" \\
+
+curl -X POST "http://localhost:8000/train" \\
+-H "Content-Type: multipart/form-data" \\
+-F "file=@/home/josh/Desktop/AS_API/test_data/train.csv" \\
+-F "equipment_name=e3" \\
+
+touch to_parquet.py
+pip install pandas pyarrow
+python csv_to_parquet.py col1.csv col1.parquet
+cat col1.parquet
+python csv_to_parquet.py col2.csv col2.parquet
+python csv_to_parquet.py col3.csv col3.parquet
+python csv_to_parquet.py col4.csv col4.parquet
+python csv_to_parquet.py col5.csv col5.parquet
+curl -X POST "http://localhost:8000/train" \\
+-H "Content-Type: multipart/form-data" \\
+-F "file=@/home/josh/Desktop/AS_API/col1.parquet" \\
+-F "file=@/home/josh/Desktop/AS_API/col2.parquet" \\
+-F "file=@/home/josh/Desktop/AS_API/col3.parquet" \\
+-F "file=@/home/josh/Desktop/AS_API/col4.parquet" \\
+-F "file=@/home/josh/Desktop/AS_API/col5.parquet" \\
+-F 'equipment_name=e3'
+curl -X POST "http://localhost:8000/train" \\
+-H "Content-Type: multipart/form-data" \\
+-F "file=@/home/josh/Desktop/AS_API/merged.csv" \\
+-F 'equipment_name=e3'
+curl -X POST "http://localhost:8000/detect" \\
+-H "Content-Type: multipart/form-data" \\
+-F "file=@/home/josh/Desktop/AS_API/merged.csv" \\
+-F 'equipment_name=e3'
+head -n 1 test_data/col1.csv
+rm col1.csv col2.csv col3.csv col4.csv col5.csv
+mkdir parquets
+mv col1.parquet col2.parquet col3.parquet col4.parquet col5.parquet parquets
+ls parquets
+mv parquets test_data
+mv csv_to_parquet.py test_data
+mv merged.csv test_data
+cd test_data
+mkdir csv
+mv col1.csv col2.csv col3.csv col4.csv col5.csv csv
+head -n 1 train.csv
+mv merged.csv csv
+mkdir jsons
+touch csv_to_json.py
+python csv_to_json.py csv/col1.csv jsons/col1.json
+python csv_to_json.py csv/col2.csv jsons/col2.json
+python csv_to_json.py csv/col3.csv jsons/col3.json
+python csv_to_json.py csv/col4.csv jsons/col4.json
+python csv_to_json.py csv/col5.csv jsons/col5.json
+curl -X POST "http://localhost:8000/train" \\
+-H "Content-Type: multipart/form-data" \\
+-F "file=@/home/josh/Desktop/AS_API/test_data/jsons/col1.json" \\
+-F "file=@/home/josh/Desktop/AS_API/test_data/jsons/col2.json" \\
+-F "file=@/home/josh/Desktop/AS_API/test_data/jsons/col3.json" \\
+-F "file=@/home/josh/Desktop/AS_API/test_data/jsons/col4.json" \\
+-F "file=@/home/josh/Desktop/AS_API/test_data/jsons/col5.json" \\
+-F 'equipment_name=e3'
+curl -X POST "http://localhost:8000/detect" \\
+-H "Content-Type: multipart/form-data" \\
+-F "file=@/home/josh/Desktop/AS_API/test_data/jsons/col1.json" \\
+-F "file=@/home/josh/Desktop/AS_API/test_data/jsons/col2.json" \\
+-F "file=@/home/josh/Desktop/AS_API/test_data/jsons/col3.json" \\
+-F "file=@/home/josh/Desktop/AS_API/test_data/jsons/col4.json" \\
+-F "file=@/home/josh/Desktop/AS_API/test_data/jsons/col5.json" \\
+-F 'equipment_name=e3'
+curl -X POST "http://localhost:8000/train" \\
+-H "Content-Type: multipart/form-data" \\
+-F "file=@/home/josh/Desktop/AS_API/col1.csv" \\
+-F "file=@/home/josh/Desktop/AS_API/col2.csv" \\
+-F "file=@/home/josh/Desktop/AS_API/col3.csv" \\
+-F "file=@/home/josh/Desktop/AS_API/col4.csv" \\
+-F "file=@/home/josh/Desktop/AS_API/col5.csv" \\
+-F 'equipment_name=e3'
+head -n 1 train_2.csv 
+mv requirements.txt test_data
+rm - rf venv
+l
+curl -X POST "http://localhost:8000/train" \\
+-H "Content-Type: multipart/form-data" \\
+-F "file=@/home/josh/Desktop/AS_API/test_data/csv/col1.csv" \\
+-F "file=@/home/josh/Desktop/AS_API/test_data/csv/col2.csv" \\
+-F "file=@/home/josh/Desktop/AS_API/test_data/csv/col3.csv" \\
+-F "file=@/home/josh/Desktop/AS_API/test_data/csv/col4.csv" \\
+-F "file=@/home/josh/Desktop/AS_API/test_data/csv/col5.csv" \\
+-F 'equipment_name=e3'
+curl -X POST "http://localhost:8000/detect" \\
+-H "Content-Type: multipart/form-data" \\
+-F "file=@/home/josh/Desktop/AS_API/test_data/csv/col1.csv" \\
+-F "file=@/home/josh/Desktop/AS_API/test_data/csv/col2.csv" \\
+-F "file=@/home/josh/Desktop/AS_API/test_data/csv/col3.csv" \\
+-F "file=@/home/josh/Desktop/AS_API/test_data/csv/col4.csv" \\
+-F "file=@/home/josh/Desktop/AS_API/test_data/csv/col5.csv" \\
+-F 'equipment_name=e3'
+curl -X POST "http://localhost:8000/train" \\
+-H "Content-Type: multipart/form-data" \\
+-F "file=@/home/josh/Desktop/AS_API/test_data/parquet/col1.parquet" \\
+-F "file=@/home/josh/Desktop/AS_API/test_data/parquet/col2.parquet" \\
+-F "file=@/home/josh/Desktop/AS_API/test_data/parquet/col3.parquet" \\
+-F "file=@/home/josh/Desktop/AS_API/test_data/parquet/col4.parquet" \\
+-F "file=@/home/josh/Desktop/AS_API/test_data/parquet/col5.parquet" \\
+-F 'equipment_name=e3'
+ls test_data
+curl -X POST "http://localhost:8000/train" \\
+-H "Content-Type: multipart/form-data" \\
+-F "file=@/home/josh/Desktop/AS_API/test_data/parquets/col1.parquet" \\
+-F "file=@/home/josh/Desktop/AS_API/test_data/parquets/col2.parquet" \\
+-F "file=@/home/josh/Desktop/AS_API/test_data/parquets/col3.parquet" \\
+-F "file=@/home/josh/Desktop/AS_API/test_data/parquets/col4.parquet" \\
+-F "file=@/home/josh/Desktop/AS_API/test_data/parquets/col5.parquet" \\
+-F 'equipment_name=e3'
+docker ps
+curl -X POST "http://localhost:8000/train" \\
+-H "Content-Type: multipart/form-data" \ 
+curl -X POST "http://localhost:8000/train" \\
+-H "Content-Type: multipart/form-data" \\
+-F 'data=[\
+  {"pressure_sensor": 87.2, "temperature_sensor": 65.1, "vibration_sensor": 0.013, "flow_rate_sensor": 32.5, "timestamp": "2025-04-08T14:00:00"},\
+  {"pressure_sensor": 85.7, "temperature_sensor": 64.8, "vibration_sensor": 0.015, "flow_rate_sensor": 31.9, "timestamp": "2025-04-08T14:01:00"}\
+]' \\
+-F "equipment_name=Pompe_42"
+curl -X POST "http://localhost:8000/train" \\
+-H "Content-Type: multipart/form-data" \\
+-F 'data=[\
+  {"pressure_sensor": 87.2, "temperature_sensor": 65.1, "vibration_sensor": 0.013, "flow_rate_sensor": 32.5, "Date": "2025-04-08T14:00:00"},\
+  {"pressure_sensor": 85.7, "temperature_sensor": 64.8, "vibration_sensor": 0.015, "flow_rate_sensor": 31.9, "Date": "2025-04-08T14:01:00"}\
+]' \\
+-F "equipment_name=Pompe_42"
+touch detect_mod_2.py
+sudo docker exec -it heuristic_cerf sh
+sudo docker exec -it practical_feistel sh
+sudo docker exec -it competent_banash sh
+sudo docker exec -it competent_banach sh
+curl -X POST "http://localhost:8000/detect_mod_1" \\
+-H "Content-Type: multipart/form-data" \\
+-F "file=@/home/josh/Desktop/AS_API/test_data/csv/col1.csv" \\
+-F "file=@/home/josh/Desktop/AS_API/test_data/csv/col2.csv" \\
+-F "file=@/home/josh/Desktop/AS_API/test_data/csv/col3.csv" \\
+-F "file=@/home/josh/Desktop/AS_API/test_data/csv/col4.csv" \\
+-F "file=@/home/josh/Desktop/AS_API/test_data/csv/col5.csv" \\
+-F 'equipment_name=e3'
+curl -X POST "http://localhost:8000/train_mod_1" \\
+-H "Content-Type: multipart/form-data" \\
+-F "file=@/home/josh/Desktop/AS_API/test_data/csv/col1.csv" \\
+-F "file=@/home/josh/Desktop/AS_API/test_data/csv/col2.csv" \\
+-F "file=@/home/josh/Desktop/AS_API/test_data/csv/col3.csv" \\
+-F "file=@/home/josh/Desktop/AS_API/test_data/csv/col4.csv" \\
+-F "file=@/home/josh/Desktop/AS_API/test_data/csv/col5.csv" \\
+-F 'equipment_name=e3'
+curl -X POST "http://localhost:8000/train_mod_2" \\
+-H "Content-Type: multipart/form-data" \\
+-F "file=@/home/josh/Desktop/AnomalySentinel/train.csv" \\
+-F 'equipment_name=e3' \\
+-F 'config_file=@/home/josh/Desktop/AnomalySentinel/config.yaml'
+curl -X POST "http://localhost:8000/train_mod_2" \\
+-H "Content-Type: multipart/form-data" \\
+-F "file=@/home/josh/Desktop/AnomalySentinel/train.csv" \\
+-F 'equipment_name=e3' \\
+-F 'config_file=@/home/josh/Desktop/AnomalySentinel/config_basic.yaml'
+touch debug.py
+mkdir debug
+ls debug
+rm -rf debug
+python debug.py
+touch train_mod_2.py
+mv detect.py detect_mod_1.py
+cd Desktop/AnomalySentinel
+touch to_do.txt
+cd Desktop/AnomalySentinel_update
+curl -X POST "http://localhost:8000/train_mod_2" \\
+-H "Content-Type: multipart/form-data" \\
+-F "file=@/home/josh/Desktop/AnomalySentinel/train.csv" \\
+-F 'equipment_name=e1' \\
+-F 'config_file=@/home/josh/Desktop/AnomalySentinel_update/config_basic.yaml'
+curl -X POST "http://localhost:8000/train_mod_1" \\
+-H "Content-Type: multipart/form-data" \\
+-F "file=@/home/josh/Desktop/AnomalySentinel_update/train.csv" \\
+-F 'equipment_name=e1' \ 
+curl -X POST "http://localhost:8000/train_mod_1" \\
+-H "Content-Type: multipart/form-data" \\
+-F "file=@/home/josh/Desktop/AnomalySentinel_update/train.csv" \\
+-F 'equipment_name=e1' 
+curl -X POST "http://localhost:8000/detect_mod_1" \\
+-H "Content-Type: multipart/form-data" \\
+-F "file=@/home/josh/Desktop/AnomalySentinel_update/test.csv" \\
+-F 'equipment_name=e1' 
+sudo docker exec -it strange_mccarthy sh
+curl -X POST "http://localhost:8000/train_mod_1" \\
+-H "Content-Type: multipart/form-data" \\
+-F "file=@/home/josh/Desktop/AnomalySentinel_update/train.csv" \\
+-F 'equipment_name=e1' \\
+-F 'config_file=@/home/josh/Desktop/AnomalySentinel_update/config'
+curl -X POST "http://localhost:8000/detect_mod_2" \\
+-H "Content-Type: multipart/form-data" \\
+-F "file=@/home/josh/Desktop/AnomalySentinel_update/test.csv" \\
+-F 'equipment_name=e1'
+sudo docker system prune -af
+curl -X POST "http://localhost:8000/train_mod_1" \\
+-H "Content-Type: multipart/form-data" \\
+-F "file=@/home/josh/Desktop/AnomalySentinel/train.csv" \\
+-F 'equipment_name=e1' \\
+-F 'config_file=@/home/josh/Desktop/AnomalySentinel_update/config_basic.yaml'
+curl -X POST "http://localhost:8000/train_mod_1" \\
+-H "Content-Type: multipart/form-data" \\
+-F "file=@/home/josh/Desktop/AnomalySentinel/train.csv" \\
+-F 'equipment_name=e1' \\
+-F 'config_file=@/home/josh/Desktop/AnomalySentinel/config_basic.yaml'
+curl -X POST "http://localhost:8000/train_mod_1" \\
+-H "Content-Type: multipart/form-data" \\
+-F "file=@/home/josh/Desktop/AnomalySentinel_update/train.csv" \\
+-F 'equipment_name=e1' \\
+-F 'config_file=@/home/josh/Desktop/AnomalySentinel_update/config_basic.yaml'
+curl -X POST "http://localhost:8000/detect_mod_1" \\
+-H "Content-Type: multipart/form-data" \\
+-F "file=@/home/josh/Desktop/AnomalySentinel_update/train.csv" \\
+-F 'equipment_name=e1' \ 
+curl -X POST "http://localhost:8000/detect_mod_1" \\
+-H "Content-Type: multipart/form-data" \\
+-F "file=@/home/josh/Desktop/AnomalySentinel_update/train.csv" \\
+-F 'equipment_name=e1'
+curl -X POST "http://localhost:8000/train_mod_2" \\
+-H "Content-Type: multipart/form-data" \\
+-F "file=@/home/josh/Desktop/AnomalySentinel_update/train.csv" \\
+-F 'equipment_name=e1' \\
+-F 'config_file=@/home/josh/Desktop/AnomalySentinel_update/config_basic.yaml'
+curl -X POST "http://localhost:8000/detect_mod_2" \\
+-H "Content-Type: multipart/form-data" \\
+-F "file=@/home/josh/Desktop/AnomalySentinel_update/train.csv" \\
+-F 'equipment_name=e1'
+curl -X POST "http://localhost:8000/train_mod_1" \\
+-H "Content-Type: multipart/form-data" \\
+-F "file=@/home/josh/Desktop/AS_API/dataframes/test_2/train.csv" \\
+-F 'equipment_name=e1'
+curl -X POST "http://localhost:8000/detect_mod_1" \\
+-H "Content-Type: multipart/form-data" \\
+-F "file=@/home/josh/Desktop/AS_API/dataframes/test_2/test.csv" \\
+-F 'equipment_name=e1'
+ls dataframes/test_2
+sudo docker exec -it great_morse sh
+git clone git@github.com:jtoulous/AS_API.git 
+curl -X POST "http://localhost:8000/train_mod_1" \\
+-H "Content-Type: multipart/form-data" \\
+-F "file=@/home/josh/Desktop/AS_API/dataframes/test_2/train.csv" \\
+-F 'equipment_name=pump2'
+curl -X POST "http://localhost:8000/detect_mod_1" \\
+-H "Content-Type: multipart/form-data" \\
+-F "file=@/home/josh/Desktop/AS_API/dataframes/test_2/test.csv" \\
+-F 'equipment_name=pump2'
+curl -X POST "http://localhost:8000/detect_mod_1" \\
+-H "Content-Type: multipart/form-data" \\
+-F "file=@/home/josh/Desktop/AS_API/dataframes/test_2/train.csv" \\
+-F 'equipment_name=pump2'
+cd Desktop/HyperFlow
+ls ..
+python training.py config.yaml
+rm -rf catboost_info
+git commit -m 'latest'
+git commit -m 'clean indicators'
+ls indicators
+cd Desktop/Trading_Tools
+ls transformers
+mkdir Trading
+mv Trading_Tools Trading
+mv HyperFlow Trading
+mv ~/Downloads/preprocessing.py .
+. Trading_Tools/venv/bin/activate
+ls crypto_db
+ls -r crypto_db/crypto
+ls -R crypto_db/crypto
+mkdir dataframes
+mv Trading_Tools/crypto_db/crypto/BTCUSDT/1M/BTCUSDT_1M.csv dataframes
+mv Trading_Tools/crypto_db/crypto/BTCUSDT/1w/BTCUSDT_1w.csv dataframes
+mv Trading_Tools/crypto_db/crypto/BTCUSDT/1d/BTCUSDT_1d.csv dataframes
+mv Trading_Tools/crypto_db/crypto/BTCUSDT/1h/BTCUSDT_1h.csv dataframes
+ls dataframes
+rm -rf Trading_Tools/crypto_db/crypto
+ls venv
+pip install -r requirements.txt
+python preprocessing.py dataframes/BTCUSDT_1d.csv dataframes/btc_1d_proc.csv medium
+cd AS_
+rm -rf AS_API
+git clone git@github.com:jtoulous/AS_API.git
+cd AS_API
+rls
+sudo docker exec -it focused_faraday sh
+sudo docker exec -it frosty_dhawan sh
+curl -X POST "http://localhost:8000/train" \\
+-H "Content-Type: multipart/form-data" \\
+-F "file=@/home/josh/Desktop/AS_API/dataframes/test_2/train.csv" \\
+-F 'equipment_name=pump1'
+curl -X POST "http://localhost:8000/detect" \\
+-H "Content-Type: multipart/form-data" \\
+-F "file=@/home/josh/Desktop/AS_API/dataframes/test_2/test.csv" \\
+-F 'equipment_name=pump1'
+curl -X POST "http://localhost:8000/detect" \\
+-H "Content-Type: multipart/form-data" \\
+-F "file=@/home/josh/Desktop/AS_API/dataframes/test_2/train.csv" \\
+-F 'equipment_name=pump4'
+curl -X POST "http://localhost:8000/detect" \\
+-H "Content-Type: multipart/form-data" \\
+-F "file=@/home/josh/Desktop/AS_API/dataframes/test_2/train.csv" \\
+-F 'equipment_name=pump1'
+curl -X POST "http://localhost:8000/train" \\
+-H "Content-Type: multipart/form-data" \\
+-F "file=@/home/josh/Desktop/AS_API/dataframes/test_2/train.csv" \\
+-F 'equipment_name=pump3'
+curl -X POST "http://localhost:8000/detect" \\
+-H "Content-Type: multipart/form-data" \\
+-F "file=@/home/josh/Desktop/AS_API/dataframes/test_2/train.csv" \\
+-F 'equipment_name=pump3'
+mkdir static_html
+mv static_html frontend
+mv ls
+touch frontend/static.py
+mkdir database
+ls database
+curl -X POST "http://localhost:8000/detect" \\
+-H "Content-Type: multipart/form-data" \\
+-F "file=@/home/josh/Desktop/AS_API/dataframes/test_2/train.csv" \\
+-F 'equipment_name=pump2'
+curl -X POST "http://localhost:8000/train" \\
+-H "Content-Type: multipart/form-data" \\
+-F "file=@/home/josh/Desktop/AS_API/dataframes/test_2/train.csv" \\
+-F 'equipment_name=pump2'
+curl -X POST "http://localhost:8000/train" \\
+-H "Content-Type: multipart/form-data" \\
+-F "file=@/home/josh/Desktop/AS_API/dataframes/test_2/train.csv" \\
+-F 'equipment_name=pump 1'
+curl -X POST "http://localhost:8000/train" \\
+-H "Content-Type: multipart/form-data" \\
+-F "file=@/home/josh/Desktop/AS_API/dataframes/test_2/train.csv" \\
+-F 'equipment_name=pump 2'
+curl -X POST "http://localhost:8000/detect" \\
+-H "Content-Type: multipart/form-data" \\
+-F "file=@/home/josh/Desktop/AS_API/dataframes/test_2/train.csv" \\
+-F 'equipment_name=pump 1'
+curl -X POST "http://localhost:8000/detect" \\
+-H "Content-Type: multipart/form-data" \\
+-F "file=@/home/josh/Desktop/AS_API/dataframes/test_2/train.csv" \\
+-F 'equipment_name=pump 2'
+cd Desktop/AS_API
+git commit -m 'frontending'
+sudo -i
+cp HyperFlow .. -r
+rm -rf AS_API AS_API_n_Workflow AS_pompe-main AnomalySentinel_update 
+sudo rm -rf AS_API AS_API_n_Workflow AS_pompe-main AnomalySentinel_update 
+ls Sentinelle
+rm -rf Sentinelle 
+cd Trading
+rm -rf Master_Trader Master_Trader_2.0 Master_trader Hyperflow_old
+ls action\ logement
+rm - rf action\ logement
+rm -rf action\ logement
+ls data
+rm -rf data
+cd monero-gui-linux-x64-v0.18.3.4
+ls monero-gui-v0.18.3.4
+ls xmrig
+rm -rf HF Basic_Scalper
+mkdir Tools
+git submodule add git@github.com:jtoulous/HyperFlow.git Tools/HyperFlow
+git submodule add git@github.com:jtoulous/Trading_Tools.git Tools/Trading_Tools
+ls Tools
+echo VirtualEnv  > .gitignore
+echo venv  > .gitignore
+ls Trading_Tools
+cd Desktop/Master_Trader
+cd Desktop/Trading
+ls Master_Trader
+cd Tools
+cd HyperFlow
+rm -rf core
+mv Tools frameworks
+cat preprocessing.py
+cat .gitmodules
+cd frameworks/
+git submodule sync
+mv frameworks Tools
+cd Tools/Trading_Tools
+git submodule
+git reset --soft HEAD~1\
+
+rm -rf Master_Trader
+git clone git@github.com:jtoulous/Master_Trader.git
+cd Master_Trader
+mkdir frameworks
+mv frameworks core
+git submodule add git@github.com:jtoulous/HyperFlow.git core/frameworks/HyperFlow
+git submodule add git@github.com:jtoulous/Trading_Tools.git core/frameworks/Trading_Tools
+cp ../Trading/preprocessing.py .
+mv preprocessing.py core
+git commit -m 'submodules'
+ls core
+cd frameworks/Trading_Tools/crypto_db
+pip intall requests
+cd ..ls
+mv frameworks/Trading_Tools/crypto_db/crypto .
+mv crypto dataframes
+cd dataframes
+mv BTCUSDT/1h/BTCUSDT_1h.csv BTCUSDT/1d/BTCUSDT_1d.csv BTCUSDT/1w/BTCUSDT_1w.csv BTCUSDT/1M/BTCUSDT_1M.csv .
+rm -rf BTCUSDT
+python preprocessing.py dataframes/BTCUSDT_1d.csv btc_1d.csv medium
+python preprocessing.py dataframes preprocessed_df BTCUSDT
+rm -rf preprocessed_df btc_1d.csv
+cd frameworks/HyperFlow/core
+pip install pyyaml
+python generate_config.py
+ls preprocessed_dfs
+python preprocessing.py dataframes preprocessed_dfs BTCUSDT
+cd Trading_Tools
+git commit -m 'labels'
+git push --force origin main\
+
+docker build -t as .
+sudo docker run -d -p 8000:8000 as
+sudo docker build -t as .
+sudo docker run -p 8000:8000 as
+uvicorn main:app --reload --host 0.0.0.0 --port 8000
+cd Deskto
+cd frame
+cd TradingView
+cd Desktop/NeuroTrading/
+git clone git@github.com:jtoulous/Time_Remixer.git
+cd Time_Remixer
+mkdir core/utils
+touch core/train.py
+touch core/predict.py
+mv core app
+mkdir frontend
+touch Dockerfile
+cd frameworks/TradingView
+uvicorn server:app --reload --host 0.0.0.0 --port 8000
+git clone https://github.com/neurotrader888/TrendLineAutomation.git
+cd TrendLineAutomation
+python trendline_automation.py
+ls TradingView
+cd frameworks/TradingTools
+cd crypto_db
+python db_manager.py BTCUSDT -timeframes 1d 1h 1w 1M -build
+ls crypto
+mv crypto/BTCUSDT/1d/BTCUSDT_1d.csv .
+rm -rf crypto
+mv frameworks/TradingTools/crypto_db/BTCUSDT_1d.csv .
+python preprocessing.py --dataframe BTCUSDT_1d.csv test
+rm -rf BTCUSDT_1d.csv
+pip install scikit-learn
+pip install numpy
+pip install requests
+pip install colorama
+python db_manager.py BTCUSDT -timeframes 1d -build
+mv crypto/BTCUSDT/1d/BTCUSDT_1d.csv ../../..
+cd ../../..
+rm -rf preprocessed.csv
+touch visualize.py
+pip install matplotlib
+pip install plotly
+python visualize.py BTCUSDT_1d.csv --volume
+python visualize.py BTCUSDT_1d.csv --window 50
+python visualize.py BTCUSDT_1d.csv
+python
+python visualize.py preprocessed.csv
+python preprocessing.py --dataframe BTCUSDT_1d.csv test preprocessed.csv
+touch replay.py
+pip install keyboard
+python replay.py -f preprocessed.csv
+python replay.py
+pip install mlpfinance
+python replay.py preprocessed.csv 
+python replay.py preprocessed.csv
+touch replay2.py
+lsl
+python replay.py preprocessed.csv -line slope_res_test intercept_res_test 20
+python replay2.py preprocessed.csv
+python replay2.py preprocessed.csv -line slope_res_test intercept_res_test 20
+python replay2.py preprocessed.csv -line slope_res_test intercept_res_test 20 -line slope_brk_test intercept_brk_test 20
+python replay2.py preprocessed.csv -line slope_res_test intercept_res_test 20 -line slope_res_brk_test intercept_res_brk_test 20
+python replay2.py preprocessed.csv -line slope_res_test intercept_res_test 20 blue -line slope_res_brk_test intercept_res_brk_test 20 blue
+python replay2.py preprocessed.csv -line slope_res_test intercept_res_test 20 blue -line slope_res_brk_test intercept_res_brk_test 20 red
+python replay2.py preprocessed.csv -bin_marker spike_test high red
+python replay2.py preprocessed.csv\\
+-line slope_res_test intercept_res_test 20 \\
+-line slope_sup_test intercept_sup_test 20 \ 
+python replay2.py preprocessed.csv\\
+-line slope_res_test intercept_res_test 20 blue \\
+-line slope_res_brk_test intercept_res_brk_test 20 purple \\
+-bin_marker spike_test high blue \\
+-line slope_sup_test intercept_sup_test 20 red \\
+-line slope_sup_brk_test intercept_sup_brk_test 20 purple \\
+-bin_marker dip_test low red
+python replay2.py preprocessed.csv \\
+-line slope_res_test intercept_res_test 20 blue \\
+-line slope_res_brk_test intercept_res_brk_test 20 purple \\
+-bin_marker spike_test high blue \\
+-line slope_sup_test intercept_sup_test 20 red \\
+-line slope_sup_brk_test intercept_sup_brk_test 20 purple \\
+-bin_marker dip_test low red
+python preprocessing.py --dataframe BTCUSDT_1d.csv test preprocessed_50.csv
+python replay2.py preprocessed_50.csv \\
+-line slope_res_test intercept_res_test 50 blue \\
+-line slope_res_brk_test intercept_res_brk_test 50 purple \\
+-bin_marker spike_test high blue \\
+-line slope_sup_test intercept_sup_test 50 red \\
+-line slope_sup_brk_test intercept_sup_brk_test 50 purple \\
+-bin_marker dip_test low red
+rm visualize.py
+mkdir mind_maps
+mv ~/Downloads/Neuro_trading_map.drawio mind_maps
+cd mind_maps
+mv Neuro_trading_map.drawio globa_structure.drawio
+python preprocessing.py --dataframe BTCUSDT_1d.csv test preprocessed_20.csv
+python preprocessing.py --dataframe BTCUSDT_1d.csv test preprocessed_30.csv
+rm mind_maps/*
+mv ~/Downloads/global_structure.drawio mind_maps/
+mv ~/Downloads/pattern_analysis.drawio mind_maps/
+python replay.py preprocessed_30.csv \\
+-line slope_res_test intercept_res_test 30 blue \\
+-line slope_res_brk_test intercept_res_brk_test 30 purple \\
+-bin_marker spike_test high blue \\
+-line slope_sup_test intercept_sup_test 30 red \\
+-line slope_sup_brk_test intercept_sup_brk_test 30 purple \\
+-bin_marker dip_test low red
+python replay.py preprocessed_50.csv \\
+-line slope_res_test intercept_res_test 50 blue \\
+-line slope_res_brk_test intercept_res_brk_test 50 purple \\
+-bin_marker spike_test high blue \\
+-line slope_sup_test intercept_sup_test 50 red \\
+-line slope_sup_brk_test intercept_sup_brk_test 50 purple \\
+-bin_marker dip_test low red
+python replay.py preprocessed_50.csv \\
+-line slope_res_test intercept_res_test 50 blue \\
+-line slope_res_brk_test intercept_res_brk_test 50 purple \\
+-bin_marker spike_test high blue \\
+-line slope_sup_test intercept_sup_test 50 red \\
+-line slope_sup_brk_test intercept_sup_brk_test 50 purple \\
+-bin_marker dip_test low red -speed 1
+python replay.py preprocessed_50.csv \\
+-line slope_res_test intercept_res_test 50 blue '-' \\
+-line slope_res_brk_test intercept_res_brk_test 50 purple '--' \\
+-bin_marker spike_test high blue \\
+-line slope_sup_test intercept_sup_test 50 red '-' \\
+-line slope_sup_brk_test intercept_sup_brk_test 50 purple '--' \\
+-bin_marker dip_test low red 
+python replay.py preprocessed_50.csv \\
+-line slope_res_test intercept_res_test 50 blue '-' \\
+-line slope_res_brk_test intercept_res_brk_test 50 purple '--' \\
+-bin_marker spike_test high blue \\
+-line slope_sup_test intercept_sup_test 50 red '-' \\
+-line slope_sup_brk_test intercept_sup_brk_test 50 purple '--' \\
+-bin_marker dip_test low red
+python replay.py -- preprocessed_50.csv \\
+-line slope_res_test intercept_res_test 50 blue - \\
+-line slope_res_brk_test intercept_res_brk_test 50 purple -- \\
+-bin_marker spike_test high blue \\
+-line slope_sup_test intercept_sup_test 50 red - \\
+-line slope_sup_brk_test intercept_sup_brk_test 50 purple -- \\
+-bin_marker dip_test low red
+python replay.py preprocessed_50.csv \\
+-line slope_res_test intercept_res_test 50 blue - \\
+-line slope_res_brk_test intercept_res_brk_test 50 purple -- \\
+-bin_marker spike_test high blue \\
+-line slope_sup_test intercept_sup_test 50 red - \\
+-line slope_sup_brk_test intercept_sup_brk_test 50 purple -- \\
+-bin_marker dip_test low red
+python replay.py preprocessed_50.csv \\
+-line slope_res_test intercept_res_test 50 blue - \\
+-line slope_res_brk_test intercept_res_brk_test 50 purple -- \\
+-bin_marker spike_test high blue \\
+-line slope_sup_test intercept_sup_test 50 red - \\
+-line slope_sup_brk_test intercept_sup_brk_test 50 purple -- \\
+-bin_marker dip_test low red\
+
+python replay.py preprocessed_50.csv -line slope_res_test intercept_res_test 50 blue - -line slope_res_brk_test intercept_res_brk_test 50 purple -- -bin_marker spike_test high blue -line slope_sup_test intercept_sup_test 50 red - -line slope_sup_brk_test intercept_sup_brk_test 50 purple -- -bin_marker dip_test low red\
+
+python replay.py preprocessed_50.csv \\
+-line slope_res_test intercept_res_test 50 blue - \\
+-line slope_res_brk_test intercept_res_brk_test 50 purple -- \\
+-line slope_sup_test intercept_sup_test 50 red - \\
+-line slope_sup_brk_test intercept_sup_brk_test 50 purple -- \\
+-bin_marker spike_test high blue \\
+-bin_marker dip_test low red\
+
+python replay.py preprocessed_50.csv \\
+-- \\
+-line slope_res_test intercept_res_test 50 blue "-" \\
+-line slope_res_brk_test intercept_res_brk_test 50 purple "--" \\
+-line slope_sup_test intercept_sup_test 50 red "-" \\
+-line slope_sup_brk_test intercept_sup_brk_test 50 purple "--" \\
+-bin_marker spike_test high blue \\
+-bin_marker dip_test low red\
+
+python replay.py preprocessed_50.csv \\
+-line slope_res_test intercept_res_test 50 blue solid \\
+-line slope_res_brk_test intercept_res_brk_test 50 purple dashed \\
+-bin_marker spike_test high blue \\
+-line slope_sup_test intercept_sup_test 50 red solid \\
+-line slope_sup_brk_test intercept_sup_brk_test 50 purple dashed \\
+-bin_marker dip_test low red\
+
+python replay.py preprocessed_50.csv \\
+-line slope_res_test intercept_res_test 50 blue \\
+-line slope_res_brk_test intercept_res_brk_test 50 purple dashed \\
+-bin_marker spike_test high blue \\
+-line slope_sup_test intercept_sup_test 50 red \\
+-line slope_sup_brk_test intercept_sup_brk_test 50 purple dashed \\
+-bin_marker dip_test low red\
+
+sudo ./Dofus\ 3.0-Setup-x86_64.AppImage
+chmod 755 Dofus\ 3.0-Setup-x86_64.AppImage
+mkdir core
+touch training.py prediction.py backtest.py live.py
+mkdir utils
+cd Desktop/paperasse
+touch ls
+rm ls
+touch situation.txt
+code situation.txt
+rm albert.txt payload.md reverse.sh scan.txt
+man nmap
+nmap -sn -sV -v 10.10.11.82
+nmap -sV -v 10.10.11.82
+mv ~/Downloads/app.zip .
+unzip app.zip
+openvpn lab_m0ckingBird42.ovpn
+npm start
+npm run
+npm install react-router-dom
+touch components/LeftBar.jsx
+touch components/LeftBar.css
+touch pages/Home.jsx pages/Home.css
+rm -rf HyperFlow Master_Trader TrendLineAutomation
+git clone git@github.com:jtoulous/Learn2Slither_bonus.git
+cp Learn2Slither/* Learn2Slither_bonus
+cp Learn2Slither/* Learn2Slither_bonus -r
+rm -rf old
+mv snake.py core app
+mv setup.py app
+cat app/setup.py
+rm app/setup.py
+mkdir new_app
+touch new_app/manager.py
+mkdir Learn2Slither_2
+cp Learn2Slither/* Learn2Slither_2
+ls Learn2Slither
+ls Learn2Slither_2
+cd Learn2Slither_2
+;s
+rm *
+cp ../Learn2Slither/main.py .
+cp ../Learn2Slither/new_app/manager.py .
+mv manager.py app
+cd app
+touch frontend/pages.py
+mkdir static
+touch static/home_page.js
+touch static/home_page.css
+mkdir static/home_page
+cat ../../NeuroTrading/frameworks/HyperFlow/utils/pages/config_page.html
+rm -rf Learn2Slither_2 Learn2Slither
+mkdir Learn2Slither
+touch backend/server.py
+touch app/routes.py
+clear
+rm -rf backend/__pycache__
+code .
+cd Learn2Slither_bonus
+ls -R
+cd Desktop/NeuroTrading
+cd frameworks
+cd TradingTools/crypto_db
+python db_manager.py BTCUSDT -timeframes 1h 4h 1d -build
+ls ../..
+git clone git@github.com:jtoulous/AnomalySentinel.git
+cd AnomalySentinel
+mkdir AS_react
+mkdir frontend backend
+touch Makefile
+rm Makefile
+cp ../NeuroTrading/Makefile .
+touch server.py
+mkdir app
+ls app
+cp ../../Learn2Slither/backend/app/routes.py .
+mv routes.py app
+rm -rf frontend
+npm create vite@latest frontend
+npm create vite@latest frontend -- --template react
+pnpm create vite@latest frontend --template react\
+
+sudo apt install pnpm
+npm init vite@latest frontend -- --template react --skip-install\
+
+npm create vite@latest frontend -- --template react -y\
+
+npm create vite@latest frontend\
+
+cd frontend
+npm install
+cd src
+mkdir pages components
+cp ../../../Learn2Slither/frontend/src/pages/Home.jsx pages 
+cp ../../../Learn2Slither/frontend/src/components/LeftBar.jsx components
+cp ../../../Learn2Slither/frontend/src/components/TopBar.jsx components
+cp ../../../Learn2Slither/frontend/src/components/TopBar.css components
+cp ../../../Learn2Slither/frontend/src/components/LeftBar.css components
+ls components
+cp ../../../AnomalySentinel/app/frontend/images/suez_logo.png .
+mv suez_logo.png assets
+npm install react-router-dom\
+
+npm run dev
+rm -rf database
+pip install oandas
+pip install pandas
+exit
+ls src
+ls -R src/
+pip install uvicorn fastapi
+python server.py
+pip freeze > requirements.txt
+cd AS_react
+ls backend/app
+ls frontend
+ls frontend/src
+ls frontend/src/pages
+ls frontend/src/components
+rm backend/database
+rm backend/database -rf
+make run
+. ../venv/bin/activate
+python backend.py run
+ls backend/core
+cat backend/database/database.db
+cd backend
+ls backend/database
+LS
+make run-dev
+cd backend/database
+sqlite
+sqlite3
+git clone git@github.com:jtoulous/AnomalySentinelReact.git
+touch .gitignore
+git commit -m 'update'
+git push
+cd Desktop/AS_react
+cd..
+cd ..
+cd AnomalySentinelReact
+git pull
+ls
+ls backend
+torrhunt
+ls
+cd ../Learn2Slither
+git pull
+cd Desktop
+rm -rf Learn2Slither Learn2Slither_bonus
+makefile
+sudo apt-key adv --keyserver keyserver.ubuntu.com --recv-keys 827C8569F2518CC677FECA1AED65462EC8D5E4C5\
+
+curl -fsSL https://archive.kali.org/archive-key.asc | sudo gpg --dearmor -o /etc/apt/trusted.gpg.d/kali-archive-keyring.gpg\
+
+sudo apt install docker-compose
+sudo apt remove -y docker docker.io docker-doc docker-compose docker-compose-plugin docker-buildx docker-buildx-plugin docker-ce docker-ce-cli containerd runc
+sudo apt autoremove -y
+which docker
+wich docker-compose
+which docker-compose
+sudo apt install -y docker-ce docker-ce-cli containerd.io docker-buildx-plugin docker-compose-plugin
+docker compose up
+sudo docker compose up
+cat .gitignore
+git push
+rm -rf database backend/database
+sudo rm -rf database backend/database
+cd ..
+rm -rf Learn2Slither
+git clone git@github.com:jtoulous/Learn2Slither.git 
+cd Learn2Slither
+cd ../AnomalySentinel
+cd ../AnomalySentinelReact
+sudo apt update
+git pull
+torrhunt
+cat Makefile
+docker compose version
+make no-docker
+rm -rf venv
+make
+sudo make
+make reset
+sudo make reset
+ls backend
+rm -rf backend/database
+ls
+ls -a
+code .gitignore
+git add .
+git commit -m 'update'
+git push
+cd Desktop/AnomalySentinelReact
+sudo make 
+make
+ls
+sudo make
+make reset
+sudo make reset
+git add .
+git commit -m 'update'
+git push
+ls
+sudo docker ps
+sudo docker exec -it anomalysentinelreact-backend /bin/sh
+sudo docker exec -it anomalysentinelreact-backend-1 /bin/sh
+cd Desktop/AnomalySentinelReact
+ls
+make 
+sudo make
+cd ../AnomalySentinel
+cd test_pumps
+python -m venv venv
+. venv/bin/activate
+pip install pandas requests 
+python run_test.py
+cat head -n 1 pump_2.csv
+cat head -n 1 pump_1_dfs/test__01-04-2024_07-04-2024.csv
+head -n 1 pump_1_dfs/test__01-04-2024_07-04-2024.csv
+mkdir test_data
+mv pump_1_dfs pump_2_dfs pump_3_dfs test_data
+deactivate
+rm -rf venv
+mv test_data ../../AnomalySentinelReact/
+ls
+cd ../..
+ls
+python -m venv venv
+. venv/bin/activate
+cd database
+pip install sqlite3
+sudo apt install sqlite3
+deactivate
+rm -rf ../venv
+sqlite3 database.db
+cd ..
+sudo make reset
+ls
+git add .
+git commit -m 'update'
+git push
+cd Desktop/AnomalySentinelReact
+make 
+make
+make reset
+sudo make reset
+rm -rf database/*
+ls
+sudo rm -rf database/*
+sudo make
+ls
+cd Desktop/AnomalySentinelReact
+sudo make reset
+sudo make
+ls
+git add .
+git commit -m 'update'
+git push
+sudo make
+flatpak install com.pokemmo.PokeMMO
+snap install pokemmo
+pokemmo
+cd Desktop/htb
+ls
+sudo openvpn lab_m0ckingBird42.ovpn
+sudo snap remove pokemmo
+sudo snap install pokemmo
+pokemmo
+ls
+cat /etc/hosts
+sudo nano /etc/host
+sudo nano /etc/hosts
+torrhunt
+sudo snap remove pokemmo
+sudo snap install pokemmo
+sudo pokemmo
+pokemmo
+torrhunt
+torrhunt
+pokemmo
+torrhunt
+pokemmo
+torrhunt
+cd Downloads
+ls
+./Dofus\ 3.0-Setup-x86_64.AppImage
+chmod 777 Dofus\ 3.0-Setup-x86_64.AppImage
+./Dofus\ 3.0-Setup-x86_64.AppImage
+torrhunt
+pokemmo
+cd Downloads
+./Dofus\ 3.0-Setup-x86_64.AppImage
+pokemmo
+./Dofus\ 3.0-Setup-x86_64.AppImage
+pokemmo
+./Dofus\ 3.0-Setup-x86_64.AppImage
+cd Downloads
+./Dofus\ 3.0-Setup-x86_64.AppImage
+cd Downloads
+./Dofus\ 3.0-Setup-x86_64.AppImage
+pokemmo
+cd Downloads
+./Dofus\ 3.0-Setup-x86_64.AppImage
+cd Downloads
+./Dofus\ 3.0-Setup-x86_64.AppImage
+cd Downloads
+torrhunt
+./Dofus\ 3.0-Setup-x86_64.AppImage
+pokemmo
+cd ../Desktop/NeuroTrading
+ls
+git pull
+git commit -m 'update'
+git pull
+cd Desktop
+mv NeuroTrading NeuroTrading_old
+git checkout -b restructuration
+rm -rf NeuroTrading
+git clone git@github.com:jtoulous/NeuroTrading.git
+cd NeuroTrading
+git branch -a
+git switch restructuration
+cat NeuroTrading.py
+cd core
+cp ../../Workforce .
+cp ../../Workforce . -r
+cd Workforce
+mkdir vision/agents
+mkdir finance/preprocessors
+mkdir numerical/preprocessors
+mkdir numerical/agents
+cd numerical
+cd agents
+touch UnsupervisedAgent.py SemiSupervisedAgent.py
+touch AnomalyDetectionAgent.py
+touch models/RegressionModel.py models/ClassificationModel.py
+ls models
+mkdir optimizers
+touch optimizers/CorrelationScorer.py
+pokemmo
+torrhunt
+git branch
+cd core/WorkForce/
+rm .git -rf
+cd ..
+ls
+ls -a
+git rm -r --cached core/WorkForce\
+
+git add .
+git commit -m 'update'
+git push
+pokemmo
+torrhunt
+pokemmo
+snap remove pokemmo
+cd ../AnomalySentinel
+cd test_pumps
+python run_test.py
+ls
+exit
+sudo code
+torrhunt
+docker exec -it anomaly-sentinel /bin/sh
+sudo docker exec -it anomaly-sentinel /bin/sh
+cd Desktop
+mkdir dss_server
+mv ~/Downloads/aqdv_dss-1.1.0.tar.gz ~/Downloads/run-dss-model.zip .
+unzip run-dss-model.zip
+mkdir run_dss
+mv run-dss-model.ipynb run-with-dss-py\ 1.ipynb notebook.code-workspace run_dss
+cd dss_server
+python -m venv venv
+. venv/bin/activate
+pip install keyring artifacts-keyring
+pip install --upgrade  aqdv-dss --extra-index-url https://suezsmartsolutions.pkgs.visualstudio.com/AlgoStore/_packaging/AlgoStorePackages/pypi/simple/
+python
+sudo apt-get update
+sudo apt install gnome-terminal
+sudo apt-get install ./docker-desktop-amd64.deb~
+sudo apt-get install ./docker-desktop-amd64.deb
+# docker login credentials removed
+docker run -d -p 899:8080 --name anomaly-sentinel  wayo1.azurecr.io/algostore/anomaly-sentinel:1.0.0-beta.20251124.4
+sudo docker run -d -p 899:8080 --name anomaly-sentinel  wayo1.azurecr.io/algostore/anomaly-sentinel:1.0.0-beta.20251124.4
+# docker login credentials removed
+docker images
+sudo docker images
+sudo  -i
+chmod +x run_dss.sh
+docker ps
+sudo docker exec -it anomaly-sentinel /bin/sh
+docker system prune -af
+cat run_dss.sh
+sudo ./run_dss.sh
+ls Input_train
+ls Input_train/Inputs
+cd Input_train/Inputs
+ls pump_1
+cd pump_1
+cd ../..
+cd ..
+ls
+sudo docker ps
+sudo docker system prune -af
+./run_dss.sh
+sudo docker stop anomaly-sentinel
+sudo docker system prune -af
+docker run -p 899:8080 --name anomaly-sentinel wayo1.azurecr.io/algostore/anomaly-sentinel:1.0.0-beta.20251124.4
+sudo docker run -p 899:8080 --name anomaly-sentinel wayo1.azurecr.io/algostore/anomaly-sentinel:1.0.0-beta.20251124.4
+sudo apt-get install ~/Downloads/docker-desktop-amd64.deb
+sudo apt update
+sudo apt --fix-broken install
+sudo apt autoclean
+sudo apt autoremove
+cd ~/Downloads
+sudo apt install kde-plasma-desktop plasma-nm sddm-theme-breeze gwenview kate okular plasma-systemmonitor kde-spectacle
+sudo apt-get install ./docker-desktop-amd64.deb
+rm -rf Pokemo*
+rm -rf Pokmo*
+rm -rf Dofus\ 3.0-Setup-x86_64.AppImage
+cd ../Desktop/dss_server
+cd 
+cd $OLDPWD
+python 
+deactivate
+pip
+rm -rf venv
+python -m venv venv
+. venv/bin/activate
+pip install jupiter-notebook
+pip install jupyter
+jupyter
+pip install keyring artifacts-keyring
+pip install --upgrade  aqdv-dss --extra-index-url https://suezsmartsolutions.pkgs.visualstudio.com/AlgoStore/_packaging/AlgoStorePackages/pypi/simple/ 
+python
+touch test_client.py
+touch run_dss.sh
+rm aqdv_dss-1.1.0.tar.gz run-dss-model.zip 
+ls ../AnomalySentinel/ls
+ls ../AnomalySentinel/
+ls ../AnomalySentinel/test_pumps
+pwd
+python test_client.pyls
+python test_client.py
+ls
+clear
+python test_client.py
+pokemmo
+sudo snap install pokemmo
+pokemmo
+torrhunt
+pokemmo
+torrhunt
+pokemmo
+cd ..
+ls
+git clone git@github.com:jtoulous/AnomalySentinelNewest.git
+cd Desktop
+git clone https://github.com/DayuanJiang/next-ai-draw-io.git
+cd next-ai-draw-io
+cat Dockerfile
+sudo docker build -t ai-drawio .
+cd ..
+ls
+git clone https://github.com/yairm210/Unciv.git
+cd Unciv
+docker compose build && docker compose up
+sudo docker compose build && sudo docker compose up
+cd ..
+ls
+rm -rf Unciv
+cd AnomalySentinelNewest
+ls
+ks
+cd Desktop
+cd ..
+cd AnomalySentinelNewest
+git pull
+cd FullStack_version
+sudo -i
+sudo make
+torrhunt
+pokemmo
+cd ~/Downloads
+cd ../Desktop
+git clone https://github.com/yairm210/Unciv.git
+ls
+docker compose build && docker compose up
+sudo docker compose build && sudo docker compose up
+docker system prune -af
+sudo docker system prune -af
+pokemmo
+torrhunt
+pokemmo
+torrhunt
+pokemmo
+torrhunt
+pokemmo
+torrhunt
+pokemmo
+torrhunt
+pokemmo
+ls
+cd Desktop
+torrhunt
+ip a
+nmap -sn 192.168.149.0/24 > scan.txt\
+
+cat scan.txt
+ip neigh
+ping -c 2 192.168.149.95
+ip route
+man ping
+ping -c 2 192.168.149.212
+nmap -sn -Pn 192.168.149.212
+nmap -sn -Pn -sV 192.168.149.212
+man nmap
+nmap -Pn -sV 192.168.149.212
+ip a | grep tun
+cd Downloads
+openvpn vpngate_219.100.37.209_tcp_443.ovpn
+sudo penvpn vpngate_219.100.37.209_tcp_443.ovpn
+sudo openvpn vpngate_219.100.37.209_tcp_443.ovpn
+mv Contrat_apprentissage.pdf ~/Desktop
+rm -rf *
+openvpn vpngate_public-vpn-47.opengw.net_tcp_443.ovpn
+man openvpn
+man openvpn | grep DDNS
+man openvpn | grep "DDNS"
+man openvpn || grep "DDNS"
+ls
+code vpngate_public-vpn-47.opengw.net_tcp_443.ovpn
+sudo openvpn --config vpngate_public-vpn-47.opengw.net_tcp_443.ovpn 
+torrhunt
+cat README
+./install.sh
+./install.sh --install
+ls
+anydesk
+./anydesk
+./anydesk.desktop
+ls
+torrhunt
+tor
+cd Downloads
+cd tor-browser-linux-x86_64-15.0.5
+cd tor-browser
+./start-tor-browser.desktop
+cd ../
+ls
+cd ../Desktop
+cd ../..
+cd Desktop
+echo 'RXEYMH-1768-OFCV-9632-GBMROK' > kraken.txt
+cat kraken.txt
+cd Desktop
+git clone git@github.com:jtoulous/copilot_agents.git
+wget -qO- https://autocomplete.sh/install.sh
+bash
+cd ..
+git clone git@github.com:jtoulous/HyperFlow
+cd HyperFlow
+ls
+make
+cd $OLDPWD
+ls
+sudo dpkg -i vscode.deb
+code
+docker ps
+sudo docker ps
+cd shell_completion
+touch BashAnticipator.py
+ls
+python -m venv venv
+cd Desktop/copilot_agents/shell_completion/
+mv BashAnticipator.py BashGenerator.py
+mv ~/Downloads/archive.zip .
+unzip archive.zip
+ls
+code
